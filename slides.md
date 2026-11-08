@@ -1,5 +1,6 @@
 ---
 theme: '@ktbhealth/slidev-theme-ktb'
+colorSchema: light
 title: 'KTB Health no HackBrasil'
 info: 'HackBrasil. Documentacao de consultas sem tirar o medico do atendimento.'
 drawings:
