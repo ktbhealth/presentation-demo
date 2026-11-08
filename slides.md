@@ -21,13 +21,15 @@ Documento clínico pronto para revisão. O médico decide. A KTB Health registra
 
 ---
 
+<div class="ktb-eyebrow">O problema</div>
+
 # O problema
 
 A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não competir.
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
-<div>
+<div class="ktb-card">
 
 ### O custo invisível
 
@@ -37,7 +39,7 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 - Adesão cai: voltar ao papel é mais rápido
 
 </div>
-<div>
+<div class="ktb-card">
 
 ### O que se perde
 
@@ -52,6 +54,8 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 
 ---
 
+<div class="ktb-eyebrow">O produto</div>
+
 # O que é o KTB Health
 
 Uma plataforma de documentação clínica para médicos.
@@ -61,11 +65,14 @@ Uma plataforma de documentação clínica para médicos.
 - **Estrutura a anamnese** com citações de evidência
 - **Entrega o rascunho** para o médico revisar
 
-<div class="pt-6 text-sm text-muted-foreground">
-Não diagnostica. Não decide. Não sugere conduta.
+<div class="pt-6 flex items-center gap-3">
+<span class="ktb-chip">Human-in-the-loop</span>
+<span class="text-sm text-muted-foreground">Não diagnostica. Não decide. Não sugere conduta.</span>
 </div>
 
 ---
+
+<div class="ktb-eyebrow">Posicionamento</div>
 
 # O que a KTB Health nunca faz
 
@@ -83,6 +90,8 @@ Human-in-the-loop não é um recurso. É o produto inteiro.
 </div>
 
 ---
+
+<div class="ktb-eyebrow">Demo</div>
 
 # Demo: do áudio à anamnese
 
@@ -120,6 +129,8 @@ Auditável ponta a ponta. Sem caixa preta.
 
 ---
 
+<div class="ktb-eyebrow">Arquitetura</div>
+
 # Como funciona: arquitetura
 
 Clean architecture com ports e adapters, em Effect TS.
@@ -144,13 +155,15 @@ Effect para erros tipados, telemetria e execução resiliente.
 
 ---
 
+<div class="ktb-eyebrow">Transcrição</div>
+
 # Transcrição em camadas
 
 Privacy first: computa no cliente antes de tocar o servidor.
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
-<div>
+<div class="ktb-card">
 
 ### Tier 1: Whisper no browser
 
@@ -159,7 +172,7 @@ Privacy first: computa no cliente antes de tocar o servidor.
 - pt-BR com vocabulário clínico
 
 </div>
-<div>
+<div class="ktb-card">
 
 ### Tier 2: fallback no servidor
 
@@ -171,11 +184,13 @@ Privacy first: computa no cliente antes de tocar o servidor.
 
 </div>
 
-<div class="pt-6 text-center text-sm">
+<div class="ktb-muted-band mt-6 text-center text-sm">
 Servidor como exceção, nunca como padrão. Áudio é dado sensível.
 </div>
 
 ---
+
+<div class="ktb-eyebrow">LLM</div>
 
 # Providers de LLM
 
@@ -197,6 +212,8 @@ Providers locais (Ollama) permitem deploy 100% on-premise. Compliance sem trade-
 
 ---
 
+<div class="ktb-eyebrow">Privacidade</div>
+
 # Privacidade e compliance
 
 A arquitetura inteira foi desenhada para o dado clínico ficar onde deveria.
@@ -213,6 +230,8 @@ Documentar não pode significar expor o paciente.
 
 ---
 
+<div class="ktb-eyebrow">Status</div>
+
 # Estado do projeto
 
 Monorepo ativo com domínio, infra e frontend.
@@ -225,13 +244,15 @@ Monorepo ativo com domínio, infra e frontend.
 
 ---
 
+<div class="ktb-eyebrow">Roadmap</div>
+
 # Roadmap
 
 O que vem depois do MVP.
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
-<div>
+<div class="ktb-card">
 
 ### Próximas entregas
 
@@ -241,7 +262,7 @@ O que vem depois do MVP.
 - Domínio próprio (`ktb.health`)
 
 </div>
-<div>
+<div class="ktb-card">
 
 ### Posicionamento
 
@@ -257,12 +278,12 @@ O que vem depois do MVP.
 
 # Obrigado
 
+<div class="ktb-cta mt-8">
+
 KTB Health. Documentação de consulta com o médico no comando.
 
-<div class="pt-10 text-lg">
-Perguntas? <span class="text-primary">Vamos conversar.</span>
+<div class="pt-6 text-lg font-medium">
+Perguntas? github.com/ktbhealth
 </div>
 
-<div class="pt-6 text-sm text-muted-foreground">
-github.com/ktbhealth
 </div>
