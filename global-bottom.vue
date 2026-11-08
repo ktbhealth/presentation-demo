@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { useNav } from "@slidev/client";
+import { computed } from "vue";
 import { Progress } from "@ktbhealth/ui/vue";
 
 const { currentSlideNo, total } = useNav();
