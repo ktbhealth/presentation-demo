@@ -21,12 +21,13 @@ Documento clínico pronto para revisão. O médico decide. A KTB Health registra
 
 <div class="pt-8"><span class="ktb-chip">Trilha: Saúde &amp; bem-estar</span></div>
 
-<!-- Abertura ~20s. Apresente o problema em uma frase. O chip mostra a trilha escolhida: Saúde & bem-estar. -->
+<!-- Abertura ~20s. Apresente o problema em uma frase. O chip mostra a trilha: Saúde & bem-estar. -->
+
 ---
 
 <div class="ktb-eyebrow">O problema</div>
 
-# O problema
+# O médico atende. Quem documenta?
 
 A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não competir.
 
@@ -56,6 +57,7 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 </div>
 
 <!-- ~30s. Foco no custo: documentar compete com atender. Impacto é um dos 4 critérios com mesmo peso. -->
+
 ---
 
 <div class="ktb-eyebrow">O produto</div>
@@ -75,6 +77,7 @@ Uma plataforma de documentação clínica para médicos.
 </div>
 
 <!-- ~30s. Quatro verbos: escuta, transcreve, estrutura, entrega. Feche com o chip Human-in-the-loop. -->
+
 ---
 
 <div class="ktb-eyebrow">Posicionamento</div>
@@ -99,35 +102,38 @@ Alinhado à trilha Saúde &amp; bem-estar: nenhuma função de diagnóstico ou p
 </div>
 
 <!-- ~30s. ELEGIBILIDADE: a trilha de saúde exclui diagnóstico/prescrição automática. Este slide é a prova de conformidade. Fale devagar aqui. -->
+
 ---
 
 <div class="ktb-eyebrow">Demo</div>
 
-# Demo: do áudio à anamnese
+# Do áudio à anamnese
 
-Fluxo completo dentro de uma consulta de exemplo.
-
-<div class="grid grid-cols-2 gap-6 pt-6 text-left text-sm">
+<div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
 <div>
 
-1. Médico inicia consulta (visita, teleconsulta ou sala)
-2. KTB captura áudio do ambiente ou do microfone
-3. Transcrição em pt-BR com timestamps
-4. LLM estrutura a anamnese por seções
-5. Cada afirmação traz a citação do trecho
-6. Médico revisa, ajusta e aprova
+### O fluxo
+
+1. Médico inicia a consulta
+2. KTB escuta e transcreve em pt-BR
+3. A anamnese se estrutura sozinha
+4. Cada afirmação cita o trecho da consulta
+5. Médico revisa, ajusta e aprova
 
 </div>
 <div>
 
-```txt
-consulta.m4a        -> áudio bruto
-transcricao.json    -> texto + timestamps
-extracao.json       -> anamnese estruturada
-citacoes.json       -> trecho -> afirmação
-aprovacao.json      -> quem assinou, quando
-```
+<div class="ktb-card">
+
+### O que o médico recebe
+
+- Anamnese pronta por seções clínicas
+- Citações que provam cada informação
+- Confiança por campo, para revisão rápida
+- PDF para o prontuário, com assinatura
+
+</div>
 
 <div class="ktb-muted-band mt-4 text-xs text-muted-foreground">
 Auditável ponta a ponta. Sem caixa preta.
@@ -137,136 +143,62 @@ Auditável ponta a ponta. Sem caixa preta.
 
 </div>
 
-<!-- ~60s. O vídeo PRECISA mostrar o produto funcionando (regulamento 7.2). Mostre: consulta de exemplo, transcrição ao vivo, anamnese com citações de evidência, médico revisando e aprovando. Dados sintéticos. -->
+<!-- ~60s. O vídeo PRECISA mostrar o produto funcionando (regulamento 7.2). Mostre: consulta de exemplo, transcrição, anamnese com citações, médico aprovando. Dados sintéticos. -->
 
 ---
 
-<div class="ktb-eyebrow">Arquitetura</div>
+<div class="ktb-eyebrow">Privacidade</div>
 
-# Como funciona: arquitetura
+# O dado clínico fica onde deveria
 
-Clean architecture com ports e adapters, em Effect TS.
-
-```ts
-// port: TranscriptionSource
-// adapter: BrowserWhisper | ServerFallback | Future sources
-
-interface AnamnesisPort {
-  document(consultation: Consultation): Effect.Effect<Anamnesis>
-}
-
-// Cloudflare Workers + D1
-// - auth e consultas (domínio)
-// - extração e transcrição sob demanda
-// - assets do frontend (TanStack Start + React)
-```
-
-<div class="pt-4 text-sm text-muted-foreground">
-Effect para erros tipados, telemetria e execução resiliente.
-</div>
-
-<!-- ~30s. Critério 'implementação técnica': ports/adapters, Effect TS, Cloudflare Workers + D1. Um minuto no máximo. -->
----
-
-<div class="ktb-eyebrow">Transcrição</div>
-
-# Transcrição em camadas
-
-Privacy first: computa no cliente antes de tocar o servidor.
+A arquitetura inteira foi desenhada para proteger o paciente.
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
 <div class="ktb-card">
 
-### Tier 1: Whisper no browser
+### No dispositivo primeiro
 
-- Áudio nunca sai do dispositivo
-- Transcrição instantânea no navegador
-- pt-BR com vocabulário clínico
+- Áudio processado no navegador do médico
+- Servidor só entra como fallback, por exceção
+- Transcrição local antes de qualquer nuvem
 
 </div>
 <div class="ktb-card">
 
-### Tier 2: fallback no servidor
+### Compliance por desenho
 
-- Dispara só com baixa confiança
-- Workers AI Whisper reprocessa o trecho
-- Resultado substitui a transcrição local
-
-</div>
+- Dados sintéticos na demo e nos testes
+- Deploy on-premise possível (sem dado sair do hospital)
+- LGPD por arquitetura, não por disclaimer
 
 </div>
 
-<div class="ktb-muted-band mt-6 text-center text-sm">
-Servidor como exceção, nunca como padrão. Áudio é dado sensível.
 </div>
 
-<!-- ~20s. Privacy first: cliente antes do servidor. Mencione o fallback que reprocessa só quando a confiança é baixa. -->
+<!-- ~30s. Dados sintéticos (exigência da trilha), áudio no cliente primeiro, LGPD por desenho, on-premise. -->
+
 ---
 
-<div class="ktb-eyebrow">LLM</div>
+<div class="ktb-eyebrow">Por que agora</div>
 
-# Providers de LLM
+# O prontuário do futuro não é um formulário
 
-Trocar de modelo não deve exigir reescrever o domínio.
-
-```ts
-// port: LlmProvider
-// adapters: Workers AI | Anthropic | OpenAI | Ollama
-
-export const extractAnamnesis = (
-  provider: LlmProvider,
-  transcript: Transcript,
-): Effect.Effect<StructuredAnamnesis, LlmError>
-```
-
-<div class="pt-4 text-sm text-muted-foreground">
-Providers locais (Ollama) permitem deploy 100% on-premise. Compliance sem trade-off.
-</div>
-
-<!-- ~15s. Trocar de modelo é configuração, não código. Rápido. -->
----
-
-<div class="ktb-eyebrow">Privacidade</div>
-
-# Privacidade e compliance
-
-A arquitetura inteira foi desenhada para o dado clínico ficar onde deveria.
-
-- **Dados sintéticos** na demo e nos testes: nenhum dado real de paciente (exigência da trilha de saúde)
-- **Áudio processado client-side primeiro** (ADR-0002)
-- Fallback de servidor apenas sob demanda e por trecho
-- Citações de evidência: toda afirmação rastreável ao áudio
-- Deploy on-premise via Ollama: zero dado sai do hospital
-- LGPD por desenho, não por disclaimer
+- **Documentação ambiente** é a próxima fronteira da saúde digital
+- O médico brasileiro carrega uma carga que a tecnologia já resolve
+- Quem chegar primeiro com confiança e compliance define a categoria
 
 <div class="pt-6 text-sm text-muted-foreground">
-Documentar não pode significar expor o paciente.
+KTB Health é uma plataforma de documentação. O julgamento clínico continua 100% humano.
 </div>
 
-<!-- ~20s. Dados sintéticos (exigência da trilha), áudio no cliente primeiro, LGPD por desenho. -->
----
+<!-- ~20s. Visão de mercado, sem jargão técnico. Feche a tese: ferramenta de documentação, nunca de decisão. -->
 
-<div class="ktb-eyebrow">Status</div>
-
-# Estado do projeto
-
-Monorepo ativo com domínio, infra e frontend.
-
-- **Core:** domain model da consulta e anamnese (Effect)
-- **Infra:** Cloudflare Workers, D1, ports/adapters
-- **Web:** TanStack Start + React, UI kit shadcn/Base UI
-- **Transcrição:** Whisper no browser + fallback servidor
-- **Tema de slides:** `@ktbhealth/slidev-theme-ktb` (este deck)
-
-<!-- Opcional se o tempo apertar. ~10s. Mostra que é produto real, não mockup. -->
 ---
 
 <div class="ktb-eyebrow">Roadmap</div>
 
-# Roadmap
-
-O que vem depois do MVP.
+# O que vem depois
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
@@ -274,25 +206,25 @@ O que vem depois do MVP.
 
 ### Próximas entregas
 
-- **Call platform própria:** virar o canal, não só capturar
-- **Desktop app (Tauri):** captura de qualquer app de chamada
+- **Canal próprio de consulta:** a KTB vira o ambiente, não só a captura
+- **App desktop:** captura de qualquer chamada, em qualquer app
 - **Histórico do paciente:** contexto entre consultas
 - Domínio próprio (`ktb.health`)
 
 </div>
 <div class="ktb-card">
 
-### Posicionamento
+### O compromisso
 
 - Documentação, nunca decisão clínica
-- Auditoria e remoção de features adjacentes a decisão
-- Conteúdo do landing e da home alinhados a essa tese
-- Vídeo de 3 min do HackBrasil
+- Cada feature passa pelo filtro do posicionamento
+- O médico no comando, sempre
 
 </div>
 </div>
 
-<!-- Opcional. ~15s. Call platform própria e desktop capture mostram ambição sem prometer demais. -->
+<!-- Opcional se o tempo apertar. ~15s. Mostra ambição sem prometer demais. -->
+
 ---
 
 # Obrigado
@@ -302,9 +234,9 @@ O que vem depois do MVP.
 KTB Health. Documentação de consulta com o médico no comando.
 
 <div class="pt-6 text-lg font-medium">
-Perguntas? github.com/ktbhealth
+github.com/ktbhealth
 </div>
 
 </div>
 
-<!-- ~10s. Encerre com github.com/ktbhealth. Lembrete: o código da submissão precisa estar em repo público NOVO criado durante o evento (regulamento 6.1). -->
+<!-- ~10s. Encerre com github.com/ktbhealth. O repo é público e criado durante o evento (regulamento 6.1). -->
