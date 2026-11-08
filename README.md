@@ -25,7 +25,7 @@ not resolve the theme's transitive `@unocss/*` dependencies correctly.
 - Positioning: KTB Health is a documentation platform. It never diagnoses,
   decides, or induces clinical decisions. The physician reviews and approves
   everything.
-- 12 slides covering problem, positioning, demo flow, architecture
-  (ports/adapters, Effect, Cloudflare Workers + D1), transcription tiers,
-  LLM providers, privacy, roadmap, and Q&A.
+- 9 slides covering problem, positioning, what KTB never does, demo
+  flow, data ownership, architecture (ports/adapters, Effect, Cloudflare
+  Workers + D1), roadmap, and thanks.
 - Slide copy avoids em/en dashes by convention.
