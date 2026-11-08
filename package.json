@@ -1,0 +1,14 @@
+{
+  "name": "presentation-draft",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "devDependencies": {
+    "@ktbhealth/slidev-theme-ktb": "github:ktbhealth/slidev-theme-ktb",
+    "@slidev/cli": "^53.1.0"
+  }
+}
