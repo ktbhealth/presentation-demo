@@ -19,6 +19,9 @@ Documentação de consulta que acontece junto com o atendimento.
 Documento clínico pronto para revisão. O médico decide. A KTB Health registra.
 </div>
 
+<div class="pt-8"><span class="ktb-chip">Trilha: Saúde &amp; bem-estar</span></div>
+
+<!-- Abertura ~20s. Apresente o problema em uma frase. O chip mostra a trilha escolhida: Saúde & bem-estar. -->
 ---
 
 <div class="ktb-eyebrow">O problema</div>
@@ -52,6 +55,7 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 
 </div>
 
+<!-- ~30s. Foco no custo: documentar compete com atender. Impacto é um dos 4 critérios com mesmo peso. -->
 ---
 
 <div class="ktb-eyebrow">O produto</div>
@@ -70,6 +74,7 @@ Uma plataforma de documentação clínica para médicos.
 <span class="text-sm text-muted-foreground">Não diagnostica. Não decide. Não sugere conduta.</span>
 </div>
 
+<!-- ~30s. Quatro verbos: escuta, transcreve, estrutura, entrega. Feche com o chip Human-in-the-loop. -->
 ---
 
 <div class="ktb-eyebrow">Posicionamento</div>
@@ -89,6 +94,11 @@ Human-in-the-loop não é um recurso. É o produto inteiro.
 
 </div>
 
+<div class="pt-4 text-sm text-muted-foreground">
+Alinhado à trilha Saúde &amp; bem-estar: nenhuma função de diagnóstico ou prescrição automática, em nenhuma camada do produto.
+</div>
+
+<!-- ~30s. ELEGIBILIDADE: a trilha de saúde exclui diagnóstico/prescrição automática. Este slide é a prova de conformidade. Fale devagar aqui. -->
 ---
 
 <div class="ktb-eyebrow">Demo</div>
@@ -127,6 +137,8 @@ Auditável ponta a ponta. Sem caixa preta.
 
 </div>
 
+<!-- ~60s. O vídeo PRECISA mostrar o produto funcionando (regulamento 7.2). Mostre: consulta de exemplo, transcrição ao vivo, anamnese com citações de evidência, médico revisando e aprovando. Dados sintéticos. -->
+
 ---
 
 <div class="ktb-eyebrow">Arquitetura</div>
@@ -153,6 +165,7 @@ interface AnamnesisPort {
 Effect para erros tipados, telemetria e execução resiliente.
 </div>
 
+<!-- ~30s. Critério 'implementação técnica': ports/adapters, Effect TS, Cloudflare Workers + D1. Um minuto no máximo. -->
 ---
 
 <div class="ktb-eyebrow">Transcrição</div>
@@ -188,6 +201,7 @@ Privacy first: computa no cliente antes de tocar o servidor.
 Servidor como exceção, nunca como padrão. Áudio é dado sensível.
 </div>
 
+<!-- ~20s. Privacy first: cliente antes do servidor. Mencione o fallback que reprocessa só quando a confiança é baixa. -->
 ---
 
 <div class="ktb-eyebrow">LLM</div>
@@ -210,6 +224,7 @@ export const extractAnamnesis = (
 Providers locais (Ollama) permitem deploy 100% on-premise. Compliance sem trade-off.
 </div>
 
+<!-- ~15s. Trocar de modelo é configuração, não código. Rápido. -->
 ---
 
 <div class="ktb-eyebrow">Privacidade</div>
@@ -218,6 +233,7 @@ Providers locais (Ollama) permitem deploy 100% on-premise. Compliance sem trade-
 
 A arquitetura inteira foi desenhada para o dado clínico ficar onde deveria.
 
+- **Dados sintéticos** na demo e nos testes: nenhum dado real de paciente (exigência da trilha de saúde)
 - **Áudio processado client-side primeiro** (ADR-0002)
 - Fallback de servidor apenas sob demanda e por trecho
 - Citações de evidência: toda afirmação rastreável ao áudio
@@ -228,6 +244,7 @@ A arquitetura inteira foi desenhada para o dado clínico ficar onde deveria.
 Documentar não pode significar expor o paciente.
 </div>
 
+<!-- ~20s. Dados sintéticos (exigência da trilha), áudio no cliente primeiro, LGPD por desenho. -->
 ---
 
 <div class="ktb-eyebrow">Status</div>
@@ -242,6 +259,7 @@ Monorepo ativo com domínio, infra e frontend.
 - **Transcrição:** Whisper no browser + fallback servidor
 - **Tema de slides:** `@ktbhealth/slidev-theme-ktb` (este deck)
 
+<!-- Opcional se o tempo apertar. ~10s. Mostra que é produto real, não mockup. -->
 ---
 
 <div class="ktb-eyebrow">Roadmap</div>
@@ -274,6 +292,7 @@ O que vem depois do MVP.
 </div>
 </div>
 
+<!-- Opcional. ~15s. Call platform própria e desktop capture mostram ambição sem prometer demais. -->
 ---
 
 # Obrigado
@@ -287,3 +306,5 @@ Perguntas? github.com/ktbhealth
 </div>
 
 </div>
+
+<!-- ~10s. Encerre com github.com/ktbhealth. Lembrete: o código da submissão precisa estar em repo público NOVO criado durante o evento (regulamento 6.1). -->
