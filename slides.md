@@ -90,6 +90,7 @@ Uma plataforma de documentação clínica para médicos.
 - **Transcreve** áudio de consulta em pt-BR
 - **Estrutura a anamnese** com citações de evidência
 - **Entrega o rascunho** para o médico revisar
+- **Independente de canal**: presencial, teleconsulta em qualquer app ou telefone. Sem lock-in, sem mudar o fluxo do médico.
 
 <div class="pt-6 flex items-center gap-3">
 <Badge variant="secondary">Human-in-the-loop</Badge>
@@ -111,7 +112,7 @@ Human-in-the-loop não é um recurso. É o produto inteiro.
 - Nunca sugere o que o médico deveria pensar
 - Nunca substitui julgamento clínico
 
-<Card class="mt-6 border-primary/30 bg-primary/5">
+<Card class="mt-6 ring-primary/40 bg-primary/5">
 <CardContent class="pt-6 text-lg">
 
 > O médico revisa, edita e aprova. Nada entra no prontuário sem assinatura.
