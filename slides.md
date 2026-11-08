@@ -209,7 +209,7 @@ KTB Health é uma plataforma de documentação. O julgamento clínico continua 1
 - **Canal próprio de consulta:** a KTB vira o ambiente, não só a captura
 - **App desktop:** captura de qualquer chamada, em qualquer app
 - **Histórico do paciente:** contexto entre consultas
-- Domínio próprio (`ktb.health`)
+- Domínio próprio do produto
 
 </div>
 <div class="ktb-card">
