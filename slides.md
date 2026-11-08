@@ -21,6 +21,30 @@ Documento clínico pronto para revisão. O médico decide. A KTB Health registra
 
 <div class="pt-8"><span class="ktb-chip">Trilha: Saúde &amp; bem-estar</span></div>
 
+<div class="mt-14 flex items-start justify-center gap-10">
+
+<div class="flex flex-col items-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<div class="mt-3 text-sm font-medium">Participante 1</div>
+</div>
+
+<div class="flex flex-col items-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<div class="mt-3 text-sm font-medium">Participante 2</div>
+</div>
+
+<div class="flex flex-col items-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<div class="mt-3 text-sm font-medium">Participante 3</div>
+</div>
+
+<div class="flex flex-col items-center">
+<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<div class="mt-3 text-sm font-medium">Participante 4</div>
+</div>
+
+</div>
+
 <!-- Abertura ~20s. Apresente o problema em uma frase. O chip mostra a trilha: Saúde & bem-estar. -->
 
 ---
