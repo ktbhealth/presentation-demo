@@ -11,8 +11,6 @@ mdc: true
 
 # KTB Health
 
-Documentação de consulta que acontece junto com o atendimento.
-
 **HackBrasil. 2026.**
 
 <div class="pt-12 text-lg text-muted-foreground">
