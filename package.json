@@ -10,5 +10,8 @@
   "devDependencies": {
     "@ktbhealth/slidev-theme-ktb": "github:ktbhealth/slidev-theme-ktb",
     "@slidev/cli": "^53.1.0"
+  },
+  "dependencies": {
+    "@ktbhealth/ui": "github:ktbhealth/ui#v0.1.0@vue"
   }
 }

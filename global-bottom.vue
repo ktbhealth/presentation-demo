@@ -1,15 +1,14 @@
 <script setup lang="ts">
 import { useNav } from "@slidev/client";
+import { Progress } from "@ktbhealth/ui/vue";
 
 const { currentSlideNo, total } = useNav();
+const percent = computed(() => (currentSlideNo / total) * 100);
 </script>
 
 <template>
 	<div class="ktb-slide-footer">
-		<div
-			class="ktb-slide-progress"
-			:style="{ width: `${(currentSlideNo / total) * 100}%` }"
-		/>
+		<Progress :model-value="percent" class="ktb-slide-progress" />
 		<div class="ktb-slide-page">{{ currentSlideNo }} / {{ total }}</div>
 	</div>
 </template>
@@ -29,9 +28,8 @@ const { currentSlideNo, total } = useNav();
 	left: 0;
 	bottom: 0;
 	height: 3px;
-	background: var(--ktb-primary, #4f46e5);
+	width: 100%;
 	border-radius: 9999px;
-	transition: width 300ms ease;
 }
 
 .ktb-slide-page {

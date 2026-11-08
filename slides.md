@@ -17,27 +17,35 @@ mdc: true
 Documento clínico pronto para revisão. O médico decide. A KTB Health registra.
 </div>
 
-<div class="pt-8"><span class="ktb-chip">Trilha: Saúde &amp; bem-estar</span></div>
+<div class="pt-8"><Badge variant="secondary">Trilha: Saúde &amp; bem-estar</Badge></div>
 
 <div class="mt-14 flex items-start justify-center gap-10">
 
 <div class="flex flex-col items-center">
-<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<Avatar class="h-16 w-16 border-2 border-primary/20">
+<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
+</Avatar>
 <div class="mt-3 text-sm font-medium">Participante 1</div>
 </div>
 
 <div class="flex flex-col items-center">
-<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<Avatar class="h-16 w-16 border-2 border-primary/20">
+<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
+</Avatar>
 <div class="mt-3 text-sm font-medium">Participante 2</div>
 </div>
 
 <div class="flex flex-col items-center">
-<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<Avatar class="h-16 w-16 border-2 border-primary/20">
+<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
+</Avatar>
 <div class="mt-3 text-sm font-medium">Participante 3</div>
 </div>
 
 <div class="flex flex-col items-center">
-<div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary/20 bg-primary/10 text-lg font-semibold text-primary">?</div>
+<Avatar class="h-16 w-16 border-2 border-primary/20">
+<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
+</Avatar>
 <div class="mt-3 text-sm font-medium">Participante 4</div>
 </div>
 
@@ -55,26 +63,29 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
-<div class="ktb-card">
-
-### O custo invisível
+<Card>
+<CardHeader><CardTitle>O custo invisível</CardTitle></CardHeader>
+<CardContent>
 
 - Consulta dura 15 a 30 minutos
 - Anamnese estruturada leva mais 20
 - Noite de papéis, abas e memória
 - Adesão cai: voltar ao papel é mais rápido
 
-</div>
-<div class="ktb-card">
+</CardContent>
+</Card>
 
-### O que se perde
+<Card>
+<CardHeader><CardTitle>O que se perde</CardTitle></CardHeader>
+<CardContent>
 
 - Detalhe que some da memória
 - Contexto entre consultas
 - Tempo de atenção do paciente
 - Consistência do registro
 
-</div>
+</CardContent>
+</Card>
 
 </div>
 
@@ -94,7 +105,7 @@ Uma plataforma de documentação clínica para médicos.
 - **Entrega o rascunho** para o médico revisar
 
 <div class="pt-6 flex items-center gap-3">
-<span class="ktb-chip">Human-in-the-loop</span>
+<Badge variant="secondary">Human-in-the-loop</Badge>
 <span class="text-sm text-muted-foreground">Não diagnostica. Não decide. Não sugere conduta.</span>
 </div>
 
@@ -113,11 +124,13 @@ Human-in-the-loop não é um recurso. É o produto inteiro.
 - Nunca sugere o que o médico deveria pensar
 - Nunca substitui julgamento clínico
 
-<div class="ktb-card mt-6 text-left">
+<Card class="mt-6 border-primary/30 bg-primary/5">
+<CardContent class="pt-6 text-lg">
 
 > O médico revisa, edita e aprova. Nada entra no prontuário sem assinatura.
 
-</div>
+</CardContent>
+</Card>
 
 <div class="pt-4 text-sm text-muted-foreground">
 Alinhado à trilha Saúde &amp; bem-estar: nenhuma função de diagnóstico ou prescrição automática, em nenhuma camada do produto.
@@ -144,20 +157,21 @@ Alinhado à trilha Saúde &amp; bem-estar: nenhuma função de diagnóstico ou p
 5. Médico revisa, ajusta e aprova
 
 </div>
-<div>
+<div class="flex flex-col gap-4">
 
-<div class="ktb-card">
-
-### O que o médico recebe
+<Card>
+<CardHeader><CardTitle>O que o médico recebe</CardTitle></CardHeader>
+<CardContent>
 
 - Anamnese pronta por seções clínicas
 - Citações que provam cada informação
 - Confiança por campo, para revisão rápida
 - PDF para o prontuário, com assinatura
 
-</div>
+</CardContent>
+</Card>
 
-<div class="ktb-muted-band mt-4 text-xs text-muted-foreground">
+<div class="ktb-muted-band text-xs text-muted-foreground">
 Auditável ponta a ponta. Sem caixa preta.
 </div>
 
@@ -177,24 +191,27 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
-<div class="ktb-card">
-
-### No dispositivo primeiro
+<Card>
+<CardHeader><CardTitle>No dispositivo primeiro</CardTitle></CardHeader>
+<CardContent>
 
 - Áudio processado no navegador do médico
 - Servidor só entra como fallback, por exceção
 - Transcrição local antes de qualquer nuvem
 
-</div>
-<div class="ktb-card">
+</CardContent>
+</Card>
 
-### Compliance por desenho
+<Card>
+<CardHeader><CardTitle>Compliance por desenho</CardTitle></CardHeader>
+<CardContent>
 
 - Dados sintéticos na demo e nos testes
 - Deploy on-premise possível (sem dado sair do hospital)
 - LGPD por arquitetura, não por disclaimer
 
-</div>
+</CardContent>
+</Card>
 
 </div>
 
@@ -224,25 +241,28 @@ KTB Health é uma plataforma de documentação. O julgamento clínico continua 1
 
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
-<div class="ktb-card">
-
-### Próximas entregas
+<Card>
+<CardHeader><CardTitle>Próximas entregas</CardTitle></CardHeader>
+<CardContent>
 
 - **Canal próprio de consulta:** a KTB vira o ambiente, não só a captura
 - **App desktop:** captura de qualquer chamada, em qualquer app
 - **Histórico do paciente:** contexto entre consultas
 - Domínio próprio do produto
 
-</div>
-<div class="ktb-card">
+</CardContent>
+</Card>
 
-### O compromisso
+<Card>
+<CardHeader><CardTitle>O compromisso</CardTitle></CardHeader>
+<CardContent>
 
 - Documentação, nunca decisão clínica
 - Cada feature passa pelo filtro do posicionamento
 - O médico no comando, sempre
 
-</div>
+</CardContent>
+</Card>
 </div>
 
 <!-- Opcional se o tempo apertar. ~15s. Mostra ambição sem prometer demais. -->
