@@ -4,7 +4,9 @@ import { computed } from "vue";
 import { Progress } from "@ktbhealth/ui/vue";
 
 const { currentSlideNo, total } = useNav();
-const percent = computed(() => (currentSlideNo / total) * 100);
+const percent = computed(() =>
+	total.value ? (currentSlideNo.value / total.value) * 100 : 0,
+);
 </script>
 
 <template>
