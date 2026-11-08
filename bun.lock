@@ -123,7 +123,7 @@
 
     "@json-render/core": ["@json-render/core@0.21.4", "", { "dependencies": { "zod": "^4.3.6" } }, "sha512-UqjpdDOmr7a9ISZisgQvgeKuBpiNQesS7PNgcstwTBlutMbgS/5fbNThvpEk4E35eMe2bpBVzwOPuaNY3xthNw=="],
 
-    "@ktbhealth/slidev-theme-ktb": ["@ktbhealth/slidev-theme-ktb@github:ktbhealth/slidev-theme-ktb#4684112", {}, "ktbhealth-slidev-theme-ktb-4684112", "sha512-d6iS7Z3ZZ6GJtwagZ5JG6eFTKDp+vj59paoW3zRxik1wrLVb8bdxDJHgM98cPQ7r0PviEsB05QP4zEnWRX98Ag=="],
+    "@ktbhealth/slidev-theme-ktb": ["@ktbhealth/slidev-theme-ktb@github:ktbhealth/slidev-theme-ktb#f7d2a30", {}, "ktbhealth-slidev-theme-ktb-f7d2a30", "sha512-SsaQ9AXns3fj5jdaYfk2XZK2I0OD1PczbPaDwuZFMrpTdnI4wPWl5kcfVVcNAkOK9b/uCyEt/60NllslduyKnw=="],
 
     "@leichtgewicht/ip-codec": ["@leichtgewicht/ip-codec@2.0.5", "", {}, "sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw=="],
 
