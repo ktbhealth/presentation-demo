@@ -9,46 +9,33 @@ transition: slide-left
 mdc: true
 ---
 
+<div class="ktb-eyebrow">HackBrasil · 2026</div>
+
 # KTB Health
 
-**HackBrasil. 2026.**
-
-<div class="pt-12 text-lg text-muted-foreground">
+<div class="pt-6 text-xl text-muted-foreground">
 Documento clínico pronto para revisão. O médico decide. A KTB Health registra.
 </div>
 
-<div class="pt-8"><Badge variant="secondary">Trilha: Saúde &amp; bem-estar</Badge></div>
-
-<div class="mt-14 flex items-start justify-center gap-10">
-
-<div class="flex flex-col items-center">
-<Avatar class="h-16 w-16 border-2 border-primary/20">
-<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
-</Avatar>
-<div class="mt-3 text-sm font-medium">Participante 1</div>
+<div class="pt-8 flex items-center gap-3">
+<Badge variant="secondary">Trilha: Saúde &amp; bem-estar</Badge>
+<Badge variant="outline">Pitch de 3 minutos</Badge>
 </div>
 
-<div class="flex flex-col items-center">
-<Avatar class="h-16 w-16 border-2 border-primary/20">
-<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
+<div class="mt-16 flex items-start justify-center gap-12">
+
+<div v-for="i in 4" :key="i" class="flex flex-col items-center">
+<Avatar class="h-20 w-20 ring-2 ring-primary/20 ring-offset-4 ring-offset-background">
+<AvatarFallback class="bg-primary/10 text-xl font-semibold text-primary">?</AvatarFallback>
 </Avatar>
-<div class="mt-3 text-sm font-medium">Participante 2</div>
+<div class="mt-4 text-sm font-medium">Participante {{ i }}</div>
+<div class="text-xs text-muted-foreground">KTB Health</div>
 </div>
 
-<div class="flex flex-col items-center">
-<Avatar class="h-16 w-16 border-2 border-primary/20">
-<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
-</Avatar>
-<div class="mt-3 text-sm font-medium">Participante 3</div>
 </div>
 
-<div class="flex flex-col items-center">
-<Avatar class="h-16 w-16 border-2 border-primary/20">
-<AvatarFallback class="bg-primary/10 text-lg font-semibold text-primary">?</AvatarFallback>
-</Avatar>
-<div class="mt-3 text-sm font-medium">Participante 4</div>
-</div>
-
+<div class="absolute bottom-16 left-1/2 -translate-x-1/2 text-xs text-muted-foreground">
+github.com/ktbhealth
 </div>
 
 <!-- Abertura ~20s. Apresente o problema em uma frase. O chip mostra a trilha: Saúde & bem-estar. -->
