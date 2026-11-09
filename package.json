@@ -8,7 +8,7 @@
     "export": "slidev export"
   },
   "devDependencies": {
-    "@ktbhealth/slidev-theme-ktb": "github:ktbhealth/slidev-theme-ktb#caf505eb1bd6d3ca25bc0509ea00e52aabf4176b",
+    "@ktbhealth/slidev-theme-ktb": "github:ktbhealth/slidev-theme-ktb#1308eb7ebcd78a8fb0278f28f1f677243323dfd0",
     "@slidev/cli": "^53.1.0"
   },
   "dependencies": {
