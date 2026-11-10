@@ -86,8 +86,7 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 
 Uma plataforma de documentação clínica para médicos.
 
-- **Escuta o atendimento** em tempo real
-- **Transcreve** áudio de consulta em pt-BR
+- **Scribe ambiente**: capta, armazena, transcreve e processa o áudio da consulta
 - **Estrutura a anamnese** com citações de evidência
 - **Entrega o rascunho** para o médico revisar
 - **Independente de canal**: presencial, teleconsulta em qualquer app ou telefone. Sem lock-in, sem mudar o fluxo do médico.
@@ -180,12 +179,12 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 <div class="grid grid-cols-2 gap-6 pt-6 text-left">
 
 <Card>
-<CardHeader><CardTitle>No dispositivo primeiro</CardTitle></CardHeader>
+<CardHeader><CardTitle>Consentimento e controle</CardTitle></CardHeader>
 <CardContent>
 
-- Áudio processado no navegador do médico
-- Servidor só entra como fallback, por exceção
-- Transcrição local antes de qualquer nuvem
+- Captura só após consentimento explícito do paciente
+- Áudio armazenado e processado sob controle do médico
+- Opção de rodar 100% no próprio ambiente (on-premise, sem dado sair do hospital)
 
 </CardContent>
 </Card>
@@ -203,7 +202,7 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 
 </div>
 
-<!-- ~30s. Dados sintéticos (exigência da trilha), áudio no cliente primeiro, LGPD por desenho, on-premise. -->
+<!-- ~30s. Dados sintéticos (exigência da trilha), consentimento explícito, LGPD por desenho, on-premise. -->
 
 ---
 
