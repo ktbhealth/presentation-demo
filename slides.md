@@ -13,7 +13,7 @@ timer: countdown
 
 <div class="ktb-eyebrow">HackBrasil · 2026</div>
 
-# KTB Health
+<KtbLogo size="lg" class="mt-4" />
 
 <div class="pt-4 text-xl text-muted-foreground">
 Documento clínico pronto para revisão.
