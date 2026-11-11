@@ -15,16 +15,21 @@ timer: countdown
 
 # KTB Health
 
-<div class="pt-6 text-xl text-muted-foreground">
-Documento clínico pronto para revisão. O médico decide. A KTB Health registra.
+<div class="pt-4 text-xl text-muted-foreground">
+Documento clínico pronto para revisão.
 </div>
 
-<div class="pt-8 flex items-center gap-3">
+<div class="mt-6 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">O médico decide.</div>
+<div class="text-2xl font-semibold leading-snug text-primary">A KTB Health registra.</div>
+</div>
+
+<div class="pt-6 flex items-center gap-3">
 <Badge variant="secondary">Trilha: Saúde &amp; bem-estar</Badge>
 <Badge variant="outline">Pitch de 3 minutos</Badge>
 </div>
 
-<div class="mt-16 flex items-start justify-center gap-6">
+<div class="mt-10 flex items-start justify-center gap-6">
 
 <div
 v-for="p in [
@@ -73,7 +78,10 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 <div class="h-9 flex-1 rounded-md bg-muted"><div class="h-9 rounded-md bg-primary" style="width: 49%"></div></div>
 <div class="w-14 text-right text-2xl font-bold text-primary">49%</div>
 </div>
-<div class="pt-1 text-lg">Para cada hora com o paciente, <strong>quase 2 horas</strong> de prontuário. E mais 1 a 2 horas por noite.</div>
+<div class="mt-2 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">Para cada hora com o paciente,</div>
+<div class="text-2xl font-semibold leading-snug text-primary">quase 2 horas de prontuário. E mais 1 a 2 por noite.</div>
+</div>
 </div>
 
 <div class="absolute bottom-10 left-14 right-14 text-xs text-muted-foreground">
@@ -95,14 +103,13 @@ A resposta incomoda. Um estudo com 57 médicos mostrou que só 27% do dia vai pa
 
 Uma plataforma de documentação clínica para médicos.
 
-- **Scribe ambiente**: escuta e transcreve a consulta
+- **Escuta e transcreve** a consulta (scribe ambiente)
 - **Estrutura a anamnese** com citações de evidência
 - **Entrega o rascunho** para o médico revisar
-- **Em qualquer canal**: presencial, teleconsulta ou telefone, sem mudar o fluxo do médico
 
-<div class="pt-6 flex items-center gap-3">
-<Badge variant="secondary">Human-in-the-loop</Badge>
-<span class="text-sm text-muted-foreground">Não diagnostica. Não decide. Não sugere conduta.</span>
+<div class="mt-8 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">Presencial, teleconsulta ou telefone.</div>
+<div class="text-2xl font-semibold leading-snug text-primary">Sem mudar o fluxo do médico.</div>
 </div>
 
 <!--
@@ -149,29 +156,29 @@ A KTB Health nunca diagnostica, nunca decide conduta, nunca diz ao médico o que
 
 A arquitetura inteira foi desenhada para proteger o paciente.
 
-<div class="grid grid-cols-2 gap-6 pt-6 text-left">
+<div class="grid grid-cols-2 gap-10 pt-6 text-left">
 
-<Card>
-<CardHeader><CardTitle>Consentimento e controle</CardTitle></CardHeader>
-<CardContent>
+<div>
+<div class="text-base font-semibold text-primary">Consentimento e controle</div>
 
 - Captura só após consentimento explícito
 - Áudio sob controle do médico
 
-</CardContent>
-</Card>
+</div>
 
-<Card>
-<CardHeader><CardTitle>Compliance por desenho</CardTitle></CardHeader>
-<CardContent>
+<div>
+<div class="text-base font-semibold text-primary">Compliance por desenho</div>
 
 - Roda 100% no próprio ambiente (on-premise)
 - Dados sintéticos na demo e nos testes
-- LGPD por arquitetura, não por disclaimer
 
-</CardContent>
-</Card>
+</div>
 
+</div>
+
+<div class="mt-8 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">LGPD por arquitetura,</div>
+<div class="text-2xl font-semibold leading-snug text-primary">não por disclaimer.</div>
 </div>
 
 <!--
@@ -191,33 +198,31 @@ A captura só começa com o consentimento explícito do paciente. O áudio fica 
 O prontuário do futuro não é um formulário.
 </div>
 
-<div class="grid grid-cols-2 gap-6 pt-5 text-left">
+<div class="grid grid-cols-2 gap-10 pt-5 text-left">
 
-<Card>
-<CardHeader><CardTitle>Por que agora</CardTitle></CardHeader>
-<CardContent>
+<div>
+<div class="text-base font-semibold text-primary">Por que agora</div>
 
-- **A fronteira:** documentação ambiente é o próximo passo da saúde digital
-- **A dor:** o tempo de tela já supera o tempo com o paciente
-- **A corrida:** quem chegar primeiro com confiança e compliance define a categoria
+- **A fronteira:** documentação ambiente
+- **A dor:** a tela já toma mais tempo que o paciente
+- **A corrida:** confiança define a categoria
 
-</CardContent>
-</Card>
-
-<Card>
-<CardHeader><CardTitle>O que vem depois</CardTitle></CardHeader>
-<CardContent>
-
-- **Canal próprio de consulta:** a KTB vira o ambiente, não só a captura
-- **Histórico do paciente:** contexto entre consultas
-- **Confiança e compliance:** cada feature passa pelo filtro do posicionamento
-
-</CardContent>
-</Card>
 </div>
 
-<div class="pt-5 text-sm text-muted-foreground">
-KTB Health é uma plataforma de documentação. O julgamento clínico continua 100% humano: o médico no comando, sempre.
+<div>
+<div class="text-base font-semibold text-primary">O que vem depois</div>
+
+- **Canal próprio:** a KTB vira o ambiente
+- **Histórico:** contexto entre consultas
+- **Filtro:** toda feature passa pelo posicionamento
+
+</div>
+
+</div>
+
+<div class="mt-6 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">Sempre documentação.</div>
+<div class="text-2xl font-semibold leading-snug text-primary">Nunca decisão.</div>
 </div>
 
 <!--
@@ -231,10 +236,9 @@ Por que agora? Porque o tempo de tela já passou o tempo com o paciente, a docum
 
 # Obrigado
 
-<div class="ktb-cta mt-8">
-
-O médico olha para o paciente. A KTB Health registra.
-
+<div class="mt-10 border-l-4 border-primary pl-6">
+<div class="text-4xl font-semibold leading-snug">O médico olha para o paciente.</div>
+<div class="text-4xl font-semibold leading-snug text-primary">A KTB Health registra.</div>
 </div>
 
 <!--
