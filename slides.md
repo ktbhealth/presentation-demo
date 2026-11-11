@@ -26,7 +26,6 @@ Documento clínico pronto para revisão.
 
 <div class="pt-6 flex items-center gap-3">
 <Badge variant="secondary">Trilha: Saúde &amp; bem-estar</Badge>
-<Badge variant="outline">Pitch de 3 minutos</Badge>
 </div>
 
 <div class="mt-10 flex items-start justify-center gap-6">
