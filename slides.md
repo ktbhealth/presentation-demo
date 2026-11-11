@@ -241,6 +241,10 @@ Por que agora? Porque o tempo de tela já passou o tempo com o paciente, a docum
 <div class="text-4xl font-semibold leading-snug text-primary">A KTB Health registra.</div>
 </div>
 
+<div class="absolute bottom-10 left-14 right-14 text-xs text-muted-foreground">
+<span class="font-semibold">KTB</span> vem da raiz consonantal semítica k-t-b, de “escrever”: <em>kataba</em> (<bdi dir="rtl">كتب</bdi>) no árabe, <em>katav</em> (<bdi dir="rtl">כתב</bdi>) no hebraico.
+</div>
+
 <!--
 Tempo ~10s
 
