@@ -125,15 +125,12 @@ Human-in-the-loop não é um recurso. É o produto inteiro.
 - Nunca sugere o que o médico deveria pensar
 - Nunca substitui julgamento clínico
 
-<Card class="mt-6 ring-primary/40 bg-primary/5">
-<CardContent class="pt-6 text-lg">
+<div class="mt-8 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">O médico revisa, edita e aprova.</div>
+<div class="text-2xl font-semibold leading-snug text-primary">Nada entra no prontuário sem assinatura.</div>
+</div>
 
-> O médico revisa, edita e aprova. Nada entra no prontuário sem assinatura.
-
-</CardContent>
-</Card>
-
-<div class="pt-4 text-sm text-muted-foreground">
+<div class="pt-8 text-sm text-muted-foreground">
 Alinhado à trilha Saúde &amp; bem-estar: sem diagnóstico nem prescrição automática, em nenhuma camada.
 </div>
 
