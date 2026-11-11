@@ -47,10 +47,10 @@ class="flex w-48 flex-col items-center"
 </div>
 
 <!--
-Tempo ~15s
+Tempo ~20s
 
 FALA:
-Olá! Somos o Emanuel, o Luis, o Vinicius e o Mickeias, da KTB Health. Na trilha Saúde e bem-estar, trazemos uma ideia simples: documento clínico pronto para revisão. O médico decide. A KTB Health registra.
+Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo olhou para a tela? Somos o Emanuel, o Luis, o Vinicius e o Mickeias, da KTB Health, e a gente quer devolver esse tempo. O médico decide. A KTB Health registra.
 -->
 
 ---
@@ -61,44 +61,37 @@ Olá! Somos o Emanuel, o Luis, o Vinicius e o Mickeias, da KTB Health. Na trilha
 
 A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não competir.
 
-<div class="grid grid-cols-2 gap-6 pt-6 text-left">
+<div class="mt-8 max-w-3xl space-y-5 text-left">
+<div class="text-sm font-medium text-muted-foreground">Como o médico divide o dia no consultório</div>
+<div class="flex items-center gap-4">
+<div class="w-56 shrink-0 text-base">Com o paciente</div>
+<div class="h-9 flex-1 rounded-md bg-muted"><div class="h-9 rounded-md bg-primary/35" style="width: 27%"></div></div>
+<div class="w-14 text-right text-2xl font-bold">27%</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-56 shrink-0 text-base font-semibold">Prontuário e burocracia</div>
+<div class="h-9 flex-1 rounded-md bg-muted"><div class="h-9 rounded-md bg-primary" style="width: 49%"></div></div>
+<div class="w-14 text-right text-2xl font-bold text-primary">49%</div>
+</div>
+<div class="pt-1 text-lg">Para cada hora com o paciente, <strong>quase 2 horas</strong> de prontuário. E mais 1 a 2 horas por noite.</div>
+</div>
 
-<Card>
-<CardHeader><CardTitle>O custo invisível</CardTitle></CardHeader>
-<CardContent>
-
-- Consulta: 15 a 30 minutos
-- Anamnese estruturada: mais 20
-- Noite de papéis, abas e memória
-
-</CardContent>
-</Card>
-
-<Card>
-<CardHeader><CardTitle>O que se perde</CardTitle></CardHeader>
-<CardContent>
-
-- Detalhe que some da memória
-- Contexto entre consultas
-- Tempo de atenção do paciente
-
-</CardContent>
-</Card>
-
+<div class="absolute bottom-10 left-14 right-14 text-xs text-muted-foreground">
+Fonte: Sinsky C. et al. Allocation of Physician Time in Ambulatory Practice. <em>Annals of Internal Medicine</em>, 2016;165(11):753-760. Observação direta de 57 médicos de 4 especialidades, EUA; horas noturnas por diário de 21 deles.
 </div>
 
 <!--
 Tempo ~25s
 
 FALA:
-Uma consulta dura de 15 a 30 minutos. E a anamnese estruturada leva mais 20. Resultado: noite de papéis, abas e memória. Quando documentar compete com atender, o detalhe some, o contexto entre consultas se perde, e o paciente recebe menos atenção. O médico atende. Quem documenta?
+A resposta incomoda. Um estudo com 57 médicos mostrou que só 27% do dia vai para o paciente. Quase metade, 49%, vai para prontuário e burocracia. Para cada hora de consulta, quase duas de papelada, e ainda uma ou duas horas por noite. O médico atende. Mas quem documenta?
 -->
 
 ---
 
 <div class="ktb-eyebrow">O produto</div>
 
-# O que é o KTB Health
+# O que é a KTB Health
 
 Uma plataforma de documentação clínica para médicos.
 
@@ -116,7 +109,7 @@ Uma plataforma de documentação clínica para médicos.
 Tempo ~25s
 
 FALA:
-A KTB Health é uma plataforma de documentação clínica. Ela escuta a consulta, transcreve, estrutura a anamnese com citações de evidência e entrega um rascunho para o médico revisar. Funciona na consulta presencial, na teleconsulta em qualquer app ou por telefone, sem mudar o fluxo do médico.
+A KTB Health documenta. Ela escuta a consulta, transcreve, estrutura a anamnese com citações de evidência e entrega um rascunho para o médico revisar. Presencial, teleconsulta ou telefone, sem mudar o fluxo do médico. Mas existe uma linha que a gente nunca cruza.
 -->
 
 ---
@@ -145,10 +138,10 @@ Alinhado à trilha Saúde &amp; bem-estar: sem diagnóstico nem prescrição aut
 </div>
 
 <!--
-Tempo ~25s
+Tempo ~20s
 
 FALA:
-E aqui está o mais importante. A KTB Health nunca diagnostica, nunca decide conduta, nunca sugere o que o médico deveria pensar. Human-in-the-loop não é um recurso: é o produto inteiro. O médico revisa, edita e aprova, e nada entra no prontuário sem assinatura.
+A KTB Health nunca diagnostica, nunca decide conduta, nunca diz ao médico o que pensar. Human-in-the-loop não é um recurso: é o produto inteiro. Nada entra no prontuário sem a assinatura do médico. E a mesma confiança vale para o paciente.
 -->
 
 ---
@@ -185,10 +178,10 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 </div>
 
 <!--
-Tempo ~25s
+Tempo ~20s
 
 FALA:
-A arquitetura inteira protege o paciente. A captura só começa depois do consentimento explícito. O áudio fica sob controle do médico, e dá para rodar tudo no próprio ambiente, sem dado sair do hospital. Na demo e nos testes usamos só dados sintéticos. LGPD por arquitetura, não por disclaimer.
+A captura só começa com o consentimento explícito do paciente. O áudio fica sob controle do médico, e tudo pode rodar dentro do próprio hospital. Na demo, só dados sintéticos. LGPD por arquitetura, não por disclaimer.
 -->
 
 ---
@@ -208,7 +201,7 @@ O prontuário do futuro não é um formulário.
 <CardContent>
 
 - **A fronteira:** documentação ambiente é o próximo passo da saúde digital
-- **A dor:** o médico brasileiro carrega uma carga que a tecnologia já resolve
+- **A dor:** o tempo de tela já supera o tempo com o paciente
 - **A corrida:** quem chegar primeiro com confiança e compliance define a categoria
 
 </CardContent>
@@ -231,10 +224,10 @@ KTB Health é uma plataforma de documentação. O julgamento clínico continua 1
 </div>
 
 <!--
-Tempo ~30s
+Tempo ~25s
 
 FALA:
-Por que agora, e o que vem depois? Agora, porque a documentação ambiente é a próxima fronteira da saúde digital, o médico brasileiro carrega uma carga que a tecnologia já resolve, e quem chegar primeiro com confiança e compliance define a categoria. Depois, o canal próprio de consulta, para a KTB ser o ambiente, e o histórico do paciente, com contexto entre consultas. E cada feature passa pelo mesmo filtro: sempre documentação, nunca decisão.
+Por que agora? Porque o tempo de tela já passou o tempo com o paciente, a documentação ambiente é a próxima fronteira da saúde digital, e quem chegar primeiro com confiança define a categoria. O que vem depois: o canal próprio de consulta e o histórico do paciente. Sempre documentação, nunca decisão.
 -->
 
 ---
@@ -243,13 +236,13 @@ Por que agora, e o que vem depois? Agora, porque a documentação ambiente é a 
 
 <div class="ktb-cta mt-8">
 
-KTB Health. Documentação de consulta com o médico no comando.
+O médico olha para o paciente. A KTB Health registra.
 
 </div>
 
 <!--
-Tempo ~5s
+Tempo ~10s
 
 FALA:
-Obrigado! O médico no comando, sempre.
+Lembra da pergunta do começo? Com a KTB Health, o médico olha para o paciente. O resto, a gente registra. Obrigado!
 -->
