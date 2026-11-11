@@ -173,53 +173,44 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 
 ---
 
-<div class="ktb-eyebrow">Por que agora</div>
+<div class="ktb-eyebrow">Por que agora · O que vem depois</div>
 
 # O prontuário do futuro não é um formulário
 
-- **Documentação ambiente** é a próxima fronteira da saúde digital
-- O médico brasileiro carrega uma carga que a tecnologia já resolve
-- Quem chegar primeiro com confiança e compliance define a categoria
-
-<div class="pt-6 text-sm text-muted-foreground">
-KTB Health é uma plataforma de documentação. O julgamento clínico continua 100% humano.
+<div class="pt-2 text-lg text-muted-foreground">
+A documentação ambiente é a próxima fronteira da saúde digital. Este é o nosso caminho.
 </div>
 
-<!-- ~20s. Visão de mercado, sem jargão técnico. Feche a tese: ferramenta de documentação, nunca de decisão. -->
-
----
-
-<div class="ktb-eyebrow">Roadmap</div>
-
-# O que vem depois
-
-<div class="grid grid-cols-2 gap-6 pt-6 text-left">
+<div class="grid grid-cols-2 gap-6 pt-5 text-left">
 
 <Card>
-<CardHeader><CardTitle>Próximas entregas</CardTitle></CardHeader>
+<CardHeader><CardTitle>Por que agora</CardTitle></CardHeader>
 <CardContent>
 
-- **Canal próprio de consulta:** a KTB vira o ambiente, não só a captura
-- **App desktop:** captura de qualquer chamada, em qualquer app
+- **A fronteira:** documentação ambiente é o próximo passo da saúde digital
+- **A dor:** o médico brasileiro carrega uma carga que a tecnologia já resolve
+- **A corrida:** quem chegar primeiro com confiança e compliance define a categoria
+
+</CardContent>
+</Card>
+
+<Card>
+<CardHeader><CardTitle>O que vem depois</CardTitle></CardHeader>
+<CardContent>
+
+- **Canal próprio de consulta e app desktop:** a KTB vira o ambiente e captura qualquer chamada, em qualquer app
 - **Histórico do paciente:** contexto entre consultas
-- Domínio próprio do produto
-
-</CardContent>
-</Card>
-
-<Card>
-<CardHeader><CardTitle>O compromisso</CardTitle></CardHeader>
-<CardContent>
-
-- Documentação, nunca decisão clínica
-- Cada feature passa pelo filtro do posicionamento
-- O médico no comando, sempre
+- **Confiança e compliance:** cada feature passa pelo filtro do posicionamento, e o produto ganha domínio próprio
 
 </CardContent>
 </Card>
 </div>
 
-<!-- Opcional se o tempo apertar. ~15s. Mostra ambição sem prometer demais. -->
+<div class="pt-5 text-sm text-muted-foreground">
+KTB Health é uma plataforma de documentação. O julgamento clínico continua 100% humano: o médico no comando, sempre.
+</div>
+
+<!-- ~30s. Visão de mercado, sem jargão técnico: cada item da esquerda tem resposta na direita (fronteira -> canal e app; dor -> histórico entre consultas; corrida -> confiança e compliance). Se o tempo apertar, resuma o roadmap em uma frase. Feche a tese: ferramenta de documentação, nunca de decisão. -->
 
 ---
 
