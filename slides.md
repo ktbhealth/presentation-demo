@@ -7,6 +7,8 @@ drawings:
   persist: false
 transition: slide-left
 mdc: true
+duration: 3min
+timer: countdown
 ---
 
 <div class="ktb-eyebrow">HackBrasil · 2026</div>
@@ -48,7 +50,15 @@ class="flex w-48 flex-col items-center"
 github.com/ktbhealth
 </div>
 
-<!-- Abertura ~20s. Apresente o problema em uma frase. O chip mostra a trilha: Saúde & bem-estar. -->
+<!--
+Tempo ~15s
+
+FALA:
+Olá! Somos o Emanuel, o Luis, o Vinicius e o Mickeias, da KTB Health. Na trilha Saúde e bem-estar, trazemos uma ideia simples: documento clínico pronto para revisão. O médico decide. A KTB Health registra.
+
+DICA:
+Apresente o problema em uma frase. O chip mostra a trilha: Saúde & bem-estar.
+-->
 
 ---
 
@@ -64,10 +74,9 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 <CardHeader><CardTitle>O custo invisível</CardTitle></CardHeader>
 <CardContent>
 
-- Consulta dura 15 a 30 minutos
-- Anamnese estruturada leva mais 20
+- Consulta: 15 a 30 minutos
+- Anamnese estruturada: mais 20
 - Noite de papéis, abas e memória
-- Adesão cai: voltar ao papel é mais rápido
 
 </CardContent>
 </Card>
@@ -79,14 +88,21 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 - Detalhe que some da memória
 - Contexto entre consultas
 - Tempo de atenção do paciente
-- Consistência do registro
 
 </CardContent>
 </Card>
 
 </div>
 
-<!-- ~30s. Foco no custo: documentar compete com atender. Impacto é um dos 4 critérios com mesmo peso. -->
+<!--
+Tempo ~25s
+
+FALA:
+Uma consulta dura de 15 a 30 minutos. E a anamnese estruturada leva mais 20. Resultado: noite de papéis, abas e memória. Quando documentar compete com atender, o detalhe some, o contexto entre consultas se perde, e o paciente recebe menos atenção. O médico atende. Quem documenta?
+
+DICA:
+Foco no custo: documentar compete com atender. Impacto é um dos 4 critérios com mesmo peso.
+-->
 
 ---
 
@@ -96,17 +112,25 @@ A consulta é onde a medicina acontece. O prontuário deveria acompanhar, não c
 
 Uma plataforma de documentação clínica para médicos.
 
-- **Scribe ambiente**: capta, armazena, transcreve e processa o áudio da consulta
+- **Scribe ambiente**: escuta e transcreve a consulta
 - **Estrutura a anamnese** com citações de evidência
 - **Entrega o rascunho** para o médico revisar
-- **Independente de canal**: presencial, teleconsulta em qualquer app ou telefone. Sem lock-in, sem mudar o fluxo do médico.
+- **Em qualquer canal**: presencial, teleconsulta ou telefone, sem mudar o fluxo do médico
 
 <div class="pt-6 flex items-center gap-3">
 <Badge variant="secondary">Human-in-the-loop</Badge>
 <span class="text-sm text-muted-foreground">Não diagnostica. Não decide. Não sugere conduta.</span>
 </div>
 
-<!-- ~30s. Quatro verbos: escuta, transcreve, estrutura, entrega. Feche com o chip Human-in-the-loop. -->
+<!--
+Tempo ~25s
+
+FALA:
+A KTB Health é uma plataforma de documentação clínica. Ela escuta a consulta, transcreve, estrutura a anamnese com citações de evidência e entrega um rascunho para o médico revisar. Funciona na consulta presencial, na teleconsulta em qualquer app ou por telefone, sem mudar o fluxo do médico.
+
+DICA:
+Quatro verbos: escuta, transcreve, estrutura, entrega. Feche com o chip Human-in-the-loop.
+-->
 
 ---
 
@@ -130,10 +154,18 @@ Human-in-the-loop não é um recurso. É o produto inteiro.
 </Card>
 
 <div class="pt-4 text-sm text-muted-foreground">
-Alinhado à trilha Saúde &amp; bem-estar: nenhuma função de diagnóstico ou prescrição automática, em nenhuma camada do produto.
+Alinhado à trilha Saúde &amp; bem-estar: sem diagnóstico nem prescrição automática, em nenhuma camada.
 </div>
 
-<!-- ~30s. ELEGIBILIDADE: a trilha de saúde exclui diagnóstico/prescrição automática. Este slide é a prova de conformidade. Fale devagar aqui. -->
+<!--
+Tempo ~25s
+
+FALA:
+E aqui está o mais importante. A KTB Health nunca diagnostica, nunca decide conduta, nunca sugere o que o médico deveria pensar. Human-in-the-loop não é um recurso: é o produto inteiro. O médico revisa, edita e aprova, e nada entra no prontuário sem assinatura.
+
+DICA:
+ELEGIBILIDADE: a trilha de saúde exclui diagnóstico/prescrição automática. Este slide é a prova de conformidade. Fale devagar aqui.
+-->
 
 ---
 
@@ -149,9 +181,8 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 <CardHeader><CardTitle>Consentimento e controle</CardTitle></CardHeader>
 <CardContent>
 
-- Captura só após consentimento explícito do paciente
-- Áudio armazenado e processado sob controle do médico
-- Opção de rodar 100% no próprio ambiente (on-premise, sem dado sair do hospital)
+- Captura só após consentimento explícito
+- Áudio sob controle do médico
 
 </CardContent>
 </Card>
@@ -160,8 +191,8 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 <CardHeader><CardTitle>Compliance por desenho</CardTitle></CardHeader>
 <CardContent>
 
+- Roda 100% no próprio ambiente (on-premise)
 - Dados sintéticos na demo e nos testes
-- Deploy on-premise possível (sem dado sair do hospital)
 - LGPD por arquitetura, não por disclaimer
 
 </CardContent>
@@ -169,7 +200,15 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 
 </div>
 
-<!-- ~30s. Dados sintéticos (exigência da trilha), consentimento explícito, LGPD por desenho, on-premise. -->
+<!--
+Tempo ~25s
+
+FALA:
+A arquitetura inteira protege o paciente. A captura só começa depois do consentimento explícito. O áudio fica sob controle do médico, e dá para rodar tudo no próprio ambiente, sem dado sair do hospital. Na demo e nos testes usamos só dados sintéticos. LGPD por arquitetura, não por disclaimer.
+
+DICA:
+Dados sintéticos (exigência da trilha), consentimento explícito, LGPD por desenho, on-premise.
+-->
 
 ---
 
@@ -198,9 +237,9 @@ A documentação ambiente é a próxima fronteira da saúde digital. Este é o n
 <CardHeader><CardTitle>O que vem depois</CardTitle></CardHeader>
 <CardContent>
 
-- **Canal próprio de consulta e app desktop:** a KTB vira o ambiente e captura qualquer chamada, em qualquer app
+- **Canal próprio e app desktop:** a KTB vira o ambiente
 - **Histórico do paciente:** contexto entre consultas
-- **Confiança e compliance:** cada feature passa pelo filtro do posicionamento, e o produto ganha domínio próprio
+- **Confiança e compliance:** cada feature passa pelo filtro do posicionamento
 
 </CardContent>
 </Card>
@@ -210,7 +249,15 @@ A documentação ambiente é a próxima fronteira da saúde digital. Este é o n
 KTB Health é uma plataforma de documentação. O julgamento clínico continua 100% humano: o médico no comando, sempre.
 </div>
 
-<!-- ~30s. Visão de mercado, sem jargão técnico: cada item da esquerda tem resposta na direita (fronteira -> canal e app; dor -> histórico entre consultas; corrida -> confiança e compliance). Se o tempo apertar, resuma o roadmap em uma frase. Feche a tese: ferramenta de documentação, nunca de decisão. -->
+<!--
+Tempo ~25s
+
+FALA:
+Por que agora? A documentação ambiente é a próxima fronteira da saúde digital, e o médico brasileiro carrega uma carga que a tecnologia já resolve. Quem chegar primeiro com confiança e compliance define a categoria. Vem aí canal próprio de consulta, app desktop e histórico do paciente. Sempre documentação, nunca decisão.
+
+DICA:
+Visão de mercado, sem jargão técnico: cada item da esquerda tem resposta na direita (fronteira -> canal e app; dor -> histórico entre consultas; corrida -> confiança e compliance). Se o tempo apertar, resuma o roadmap em uma frase. Feche a tese: ferramenta de documentação, nunca de decisão.
+-->
 
 ---
 
@@ -226,4 +273,12 @@ github.com/ktbhealth
 
 </div>
 
-<!-- ~10s. Encerre com github.com/ktbhealth. O repo é público e criado durante o evento (regulamento 6.1). -->
+<!--
+Tempo ~8s
+
+FALA:
+Obrigado! O repositório é público, em github.com/ktbhealth. O médico no comando, sempre.
+
+DICA:
+Encerre com github.com/ktbhealth. O repo é público e criado durante o evento (regulamento 6.1).
+-->
