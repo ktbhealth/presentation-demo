@@ -100,11 +100,32 @@ A resposta incomoda. Um estudo com 57 médicos mostrou que só 27% do dia vai pa
 
 # O que é a KTB Health
 
+<div class="absolute top-12 right-14 flex items-center gap-2.5">
+<div class="flex h-10 w-10 items-center justify-center rounded-[10px] bg-primary text-white">
+<svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path v-for="d in ['M12 7v6','M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20','M9 10h6']" :key="d" :d="d" /></svg>
+</div>
+<div class="text-xl font-bold tracking-tight">KTB Health</div>
+</div>
+
 Uma plataforma de documentação clínica para médicos.
 
-- **Escuta e transcreve** a consulta (scribe ambiente)
-- **Estrutura a anamnese** com citações de evidência
-- **Entrega o rascunho** para o médico revisar
+<div class="mt-8 flex items-start justify-between">
+<template v-for="(st, i) in [
+{ t: 'Escuta', d: 'a consulta, com consentimento', p: ['M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z', 'M19 10v2a7 7 0 0 1-14 0v-2', 'M12 19v3'] },
+{ t: 'Transcreve', d: 'o áudio vira texto', p: ['M2 10v3', 'M6 6v11', 'M10 3v18', 'M14 8v7', 'M18 5v13', 'M22 10v3'] },
+{ t: 'Estrutura', d: 'a anamnese, com citações de evidência', p: ['M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z', 'M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2', 'M12 11h4', 'M12 16h4', 'M8 11h.01', 'M8 16h.01'] },
+{ t: 'Médico revisa', d: 'edita e assina o rascunho', p: ['M13 21h8', 'M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z'] },
+]" :key="st.t">
+<div class="flex w-44 flex-col items-center text-center">
+<div :class="['flex h-16 w-16 items-center justify-center rounded-full', i === 3 ? 'bg-primary text-white' : 'bg-primary/10 text-primary']">
+<svg viewBox="0 0 24 24" class="h-8 w-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path v-for="d in st.p" :key="d" :d="d" /></svg>
+</div>
+<div :class="['mt-3 text-base font-semibold', i === 3 ? 'text-primary' : '']">{{ st.t }}</div>
+<div class="text-sm leading-snug text-muted-foreground">{{ st.d }}</div>
+</div>
+<svg v-if="i < 3" viewBox="0 0 24 24" class="mt-5 h-6 w-6 shrink-0 text-primary/50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6" /></svg>
+</template>
+</div>
 
 <div class="mt-8 border-l-4 border-primary pl-6">
 <div class="text-2xl font-semibold leading-snug">Presencial, teleconsulta ou telefone.</div>
