@@ -100,13 +100,6 @@ A resposta incomoda. Um estudo com 57 médicos mostrou que só 27% do dia vai pa
 
 # O que é a KTB Health
 
-<div class="absolute top-12 right-14 flex items-center gap-2.5">
-<div class="flex h-10 w-10 items-center justify-center rounded-[10px] bg-primary text-white">
-<svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path v-for="d in ['M12 7v6','M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20','M9 10h6']" :key="d" :d="d" /></svg>
-</div>
-<div class="text-xl font-bold tracking-tight">KTB Health</div>
-</div>
-
 Uma plataforma de documentação clínica para médicos.
 
 <div class="mt-8 flex items-start justify-between">
