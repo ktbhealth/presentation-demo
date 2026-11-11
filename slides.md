@@ -46,18 +46,11 @@ class="flex w-48 flex-col items-center"
 
 </div>
 
-<div class="absolute bottom-16 left-1/2 -translate-x-1/2 text-xs text-muted-foreground">
-github.com/ktbhealth
-</div>
-
 <!--
 Tempo ~15s
 
 FALA:
 Olá! Somos o Emanuel, o Luis, o Vinicius e o Mickeias, da KTB Health. Na trilha Saúde e bem-estar, trazemos uma ideia simples: documento clínico pronto para revisão. O médico decide. A KTB Health registra.
-
-DICA:
-Apresente o problema em uma frase. O chip mostra a trilha: Saúde & bem-estar.
 -->
 
 ---
@@ -99,9 +92,6 @@ Tempo ~25s
 
 FALA:
 Uma consulta dura de 15 a 30 minutos. E a anamnese estruturada leva mais 20. Resultado: noite de papéis, abas e memória. Quando documentar compete com atender, o detalhe some, o contexto entre consultas se perde, e o paciente recebe menos atenção. O médico atende. Quem documenta?
-
-DICA:
-Foco no custo: documentar compete com atender. Impacto é um dos 4 critérios com mesmo peso.
 -->
 
 ---
@@ -127,9 +117,6 @@ Tempo ~25s
 
 FALA:
 A KTB Health é uma plataforma de documentação clínica. Ela escuta a consulta, transcreve, estrutura a anamnese com citações de evidência e entrega um rascunho para o médico revisar. Funciona na consulta presencial, na teleconsulta em qualquer app ou por telefone, sem mudar o fluxo do médico.
-
-DICA:
-Quatro verbos: escuta, transcreve, estrutura, entrega. Feche com o chip Human-in-the-loop.
 -->
 
 ---
@@ -162,9 +149,6 @@ Tempo ~25s
 
 FALA:
 E aqui está o mais importante. A KTB Health nunca diagnostica, nunca decide conduta, nunca sugere o que o médico deveria pensar. Human-in-the-loop não é um recurso: é o produto inteiro. O médico revisa, edita e aprova, e nada entra no prontuário sem assinatura.
-
-DICA:
-ELEGIBILIDADE: a trilha de saúde exclui diagnóstico/prescrição automática. Este slide é a prova de conformidade. Fale devagar aqui.
 -->
 
 ---
@@ -205,9 +189,6 @@ Tempo ~25s
 
 FALA:
 A arquitetura inteira protege o paciente. A captura só começa depois do consentimento explícito. O áudio fica sob controle do médico, e dá para rodar tudo no próprio ambiente, sem dado sair do hospital. Na demo e nos testes usamos só dados sintéticos. LGPD por arquitetura, não por disclaimer.
-
-DICA:
-Dados sintéticos (exigência da trilha), consentimento explícito, LGPD por desenho, on-premise.
 -->
 
 ---
@@ -254,9 +235,6 @@ Tempo ~25s
 
 FALA:
 Por que agora? A documentação ambiente é a próxima fronteira da saúde digital, e o médico brasileiro carrega uma carga que a tecnologia já resolve. Quem chegar primeiro com confiança e compliance define a categoria. Vem aí canal próprio de consulta, app desktop e histórico do paciente. Sempre documentação, nunca decisão.
-
-DICA:
-Visão de mercado, sem jargão técnico: cada item da esquerda tem resposta na direita (fronteira -> canal e app; dor -> histórico entre consultas; corrida -> confiança e compliance). Se o tempo apertar, resuma o roadmap em uma frase. Feche a tese: ferramenta de documentação, nunca de decisão.
 -->
 
 ---
@@ -267,18 +245,11 @@ Visão de mercado, sem jargão técnico: cada item da esquerda tem resposta na d
 
 KTB Health. Documentação de consulta com o médico no comando.
 
-<div class="pt-6 text-lg font-medium">
-github.com/ktbhealth
-</div>
-
 </div>
 
 <!--
-Tempo ~8s
+Tempo ~5s
 
 FALA:
-Obrigado! O repositório é público, em github.com/ktbhealth. O médico no comando, sempre.
-
-DICA:
-Encerre com github.com/ktbhealth. O repo é público e criado durante o evento (regulamento 6.1).
+Obrigado! O médico no comando, sempre.
 -->
