@@ -137,49 +137,6 @@ Alinhado à trilha Saúde &amp; bem-estar: nenhuma função de diagnóstico ou p
 
 ---
 
-<div class="ktb-eyebrow">Demo</div>
-
-# Do áudio à anamnese
-
-<div class="grid grid-cols-2 gap-6 pt-6 text-left">
-
-<div>
-
-### O fluxo
-
-1. Médico inicia a consulta
-2. KTB escuta e transcreve em pt-BR
-3. A anamnese se estrutura sozinha
-4. Cada afirmação cita o trecho da consulta
-5. Médico revisa, ajusta e aprova
-
-</div>
-<div class="flex flex-col gap-4">
-
-<Card>
-<CardHeader><CardTitle>O que o médico recebe</CardTitle></CardHeader>
-<CardContent>
-
-- Anamnese pronta por seções clínicas
-- Citações que provam cada informação
-- Confiança por campo, para revisão rápida
-- PDF para o prontuário, com assinatura
-
-</CardContent>
-</Card>
-
-<div class="ktb-muted-band text-xs text-muted-foreground">
-Auditável ponta a ponta. Sem caixa preta.
-</div>
-
-</div>
-
-</div>
-
-<!-- ~60s. O vídeo PRECISA mostrar o produto funcionando (regulamento 7.2). Mostre: consulta de exemplo, transcrição, anamnese com citações, médico aprovando. Dados sintéticos. -->
-
----
-
 <div class="ktb-eyebrow">Privacidade</div>
 
 # O dado clínico fica onde deveria
