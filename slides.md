@@ -193,12 +193,12 @@ A arquitetura inteira protege o paciente. A captura só começa depois do consen
 
 ---
 
-<div class="ktb-eyebrow">Por que agora · O que vem depois</div>
+<div class="ktb-eyebrow">Visão</div>
 
-# O prontuário do futuro não é um formulário
+# Por que agora, e o que vem depois
 
 <div class="pt-2 text-lg text-muted-foreground">
-A documentação ambiente é a próxima fronteira da saúde digital. Este é o nosso caminho.
+O prontuário do futuro não é um formulário.
 </div>
 
 <div class="grid grid-cols-2 gap-6 pt-5 text-left">
@@ -218,7 +218,7 @@ A documentação ambiente é a próxima fronteira da saúde digital. Este é o n
 <CardHeader><CardTitle>O que vem depois</CardTitle></CardHeader>
 <CardContent>
 
-- **Canal próprio e app desktop:** a KTB vira o ambiente
+- **Canal próprio de consulta:** a KTB vira o ambiente, não só a captura
 - **Histórico do paciente:** contexto entre consultas
 - **Confiança e compliance:** cada feature passa pelo filtro do posicionamento
 
@@ -231,10 +231,10 @@ KTB Health é uma plataforma de documentação. O julgamento clínico continua 1
 </div>
 
 <!--
-Tempo ~25s
+Tempo ~30s
 
 FALA:
-Por que agora? A documentação ambiente é a próxima fronteira da saúde digital, e o médico brasileiro carrega uma carga que a tecnologia já resolve. Quem chegar primeiro com confiança e compliance define a categoria. Vem aí canal próprio de consulta, app desktop e histórico do paciente. Sempre documentação, nunca decisão.
+Por que agora, e o que vem depois? Agora, porque a documentação ambiente é a próxima fronteira da saúde digital, o médico brasileiro carrega uma carga que a tecnologia já resolve, e quem chegar primeiro com confiança e compliance define a categoria. Depois, o canal próprio de consulta, para a KTB ser o ambiente, e o histórico do paciente, com contexto entre consultas. E cada feature passa pelo mesmo filtro: sempre documentação, nunca decisão.
 -->
 
 ---
