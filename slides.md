@@ -29,9 +29,10 @@ v-for="p in [
 { name: 'Emanuel Corrêa Carneiro', initials: 'EC', photo: '/team/emanuel-correa-carneiro.jpg' },
 { name: 'Luis Emidio', initials: 'LE', photo: '/team/luis-emidio.jpg' },
 { name: 'Vinicius Emidio Bosi', initials: 'VB', photo: '/team/vinicius-emidio-bosi.jpg' },
+{ name: 'Mickeias Charles', initials: 'MC', photo: '/team/mickeias-charles.jpg' },
 ]"
 :key="p.name"
-class="flex w-60 flex-col items-center"
+class="flex w-48 flex-col items-center"
 >
 <Avatar class="h-20 w-20 ring-2 ring-primary/20 ring-offset-4 ring-offset-background">
 <AvatarImage :src="p.photo" :alt="p.name" />
