@@ -22,13 +22,22 @@ Documento clínico pronto para revisão. O médico decide. A KTB Health registra
 <Badge variant="outline">Pitch de 3 minutos</Badge>
 </div>
 
-<div class="mt-16 flex items-start justify-center gap-12">
+<div class="mt-16 flex items-start justify-center gap-6">
 
-<div v-for="i in 4" :key="i" class="flex flex-col items-center">
+<div
+v-for="p in [
+{ name: 'Emanuel Corrêa Carneiro', initials: 'EC', photo: '/team/emanuel-correa-carneiro.jpg' },
+{ name: 'Luis Emidio', initials: 'LE', photo: '/team/luis-emidio.jpg' },
+{ name: 'Vinicius Emidio Bosi', initials: 'VB', photo: '/team/vinicius-emidio-bosi.jpg' },
+]"
+:key="p.name"
+class="flex w-60 flex-col items-center"
+>
 <Avatar class="h-20 w-20 ring-2 ring-primary/20 ring-offset-4 ring-offset-background">
-<AvatarFallback class="bg-primary/10 text-xl font-semibold text-primary">?</AvatarFallback>
+<AvatarImage :src="p.photo" :alt="p.name" />
+<AvatarFallback class="bg-primary/10 text-xl font-semibold text-primary">{{ p.initials }}</AvatarFallback>
 </Avatar>
-<div class="mt-4 text-sm font-medium">Participante {{ i }}</div>
+<div class="mt-4 text-center text-sm font-medium leading-tight">{{ p.name }}</div>
 <div class="text-xs text-muted-foreground">KTB Health</div>
 </div>
 
