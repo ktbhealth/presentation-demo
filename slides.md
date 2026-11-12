@@ -198,7 +198,7 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 Tempo ~20s
 
 FALA:
-A captura só começa com o consentimento explícito do paciente. O áudio fica sob controle do médico, e tudo pode rodar dentro do próprio hospital. Na demo, só dados sintéticos. LGPD por arquitetura, não por disclaimer.
+A captura só começa com o consentimento explícito do paciente. O áudio fica sob controle do médico, e tudo pode rodar dentro do próprio hospital. Na demo, só dados sintéticos. LGPD por arquitetura, não por disclaimer. Produto pronto, confiança resolvida. Então, por que agora?
 -->
 
 ---
@@ -242,7 +242,7 @@ O prontuário do futuro não é um formulário.
 Tempo ~25s
 
 FALA:
-Por que agora? Porque o tempo de tela já passou o tempo com o paciente, a documentação ambiente é a próxima fronteira da saúde digital, e quem chegar primeiro com confiança define a categoria. O que vem depois: o canal próprio de consulta e o histórico do paciente. Sempre documentação, nunca decisão.
+Porque o prontuário do futuro não é um formulário. A fronteira é a documentação ambiente. A dor é real: a tela já toma mais tempo que o paciente. E a corrida começou: confiança define a categoria. O que vem depois? O canal próprio, o histórico entre consultas, e um filtro para toda feature: sempre documentação, nunca decisão.
 -->
 
 ---
