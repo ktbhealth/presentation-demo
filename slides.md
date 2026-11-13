@@ -182,7 +182,7 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 <div>
 <div class="text-base font-semibold text-primary">Compliance por desenho</div>
 
-- Roda 100% no próprio ambiente (on-premise)
+- Self-hosting no próprio ambiente, mediante acordo
 - Dados sintéticos na demo e nos testes
 
 </div>
@@ -198,7 +198,7 @@ A arquitetura inteira foi desenhada para proteger o paciente.
 Tempo ~20s
 
 FALA:
-A captura só começa com o consentimento explícito do paciente. O áudio fica sob controle do médico, e tudo pode rodar dentro do próprio hospital. Na demo, só dados sintéticos. LGPD por arquitetura, não por disclaimer. Produto pronto, confiança resolvida. Então, por que agora?
+A captura só começa com o consentimento explícito do paciente. O áudio fica sob controle do médico, e tudo pode rodar dentro do próprio hospital mediante acordo. Na demo, só dados sintéticos. LGPD por arquitetura, não por disclaimer. Produto pronto, confiança resolvida. Então, por que agora?
 -->
 
 ---
