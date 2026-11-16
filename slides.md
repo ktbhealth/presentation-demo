@@ -35,7 +35,6 @@ v-for="p in [
 { name: 'Emanuel Corrêa Carneiro', initials: 'EC', photo: '/team/emanuel-correa-carneiro.jpg' },
 { name: 'Luis Emidio', initials: 'LE', photo: '/team/luis-emidio.jpg' },
 { name: 'Vinicius Emidio Bosi', initials: 'VB', photo: '/team/vinicius-emidio-bosi.jpg' },
-{ name: 'Mickeias Charles', initials: 'MC', photo: '/team/mickeias-charles.jpg' },
 ]"
 :key="p.name"
 class="flex w-48 flex-col items-center"
@@ -54,7 +53,7 @@ class="flex w-48 flex-col items-center"
 Tempo ~20s
 
 FALA:
-Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo olhou para a tela? Somos o Emanuel, o Luis, o Vinicius e o Mickeias, da KTB Health, e a gente quer devolver esse tempo. O médico decide. A KTB Health registra.
+Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo olhou para a tela? Somos o Emanuel, o Luis e o Vinicius, da KTB Health, e a gente quer devolver esse tempo. O médico decide. A KTB Health registra.
 -->
 
 ---
