@@ -1,6 +1,6 @@
-# presentation-draft
+# presentation-demo
 
-Slidev deck for KTB Health's HackBrasil talk (pt-BR).
+Slidev demo deck for KTB Health's HackBrasil final presentation (pt-BR) — forked from presentation-draft.
 
 ## Run
 

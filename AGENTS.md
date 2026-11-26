@@ -1,6 +1,6 @@
-# presentation-draft — agent guide
+# presentation-demo — agent guide
 
-Slidev pitch deck (HackBrasil). Portuguese copy is intentional — the
+Slidev demo deck (HackBrasil final). Portuguese copy is intentional — the
 deck is presented in PT-BR; don't translate slides to English.
 
 ## Commands
