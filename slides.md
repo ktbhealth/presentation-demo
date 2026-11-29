@@ -30,11 +30,9 @@ class="w-1.5 rounded-full"
 ></div>
 </div>
 
-<div class="pt-8 text-5xl font-semibold leading-tight">
-O médico decide.
-</div>
-<div class="text-5xl font-semibold leading-tight text-primary">
-A KTB Health registra.
+<div class="pt-8 text-4xl font-semibold leading-tight">
+Devolva o tempo do médico<br />
+<span class="text-primary">ao paciente.</span>
 </div>
 
 <div class="pt-4 text-lg text-muted-foreground">
@@ -53,7 +51,7 @@ Emanuel Corrêa Carneiro · Luis Emidio · Vinicius Emidio Bosi
 Tempo ~18s
 
 FALA:
-Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo olhou para a tela? Somos o Emanuel, o Luis e o Vinicius, da KTB Health, e construímos algo para devolver esse tempo. O médico decide. A KTB Health registra.
+Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo olhou para a tela? Somos o Emanuel, o Luis e o Vinicius, da KTB Health, e a nossa missão é simples: devolver o tempo do médico ao paciente.
 -->
 
 ---
