@@ -2,7 +2,7 @@
 theme: '@ktbhealth/slidev-theme-ktb'
 colorSchema: light
 title: 'KTB Health no HackBrasil'
-info: 'HackBrasil. Documentação de consultas sem tirar o médico do atendimento.'
+info: 'HackBrasil. Prontuário escrito durante a consulta, não depois.'
 drawings:
   persist: false
 transition: slide-left
@@ -13,47 +13,47 @@ timer: countdown
 
 <div class="ktb-eyebrow">HackBrasil · 2026</div>
 
-<KtbLogo size="lg" class="mt-4" />
+<KtbLogo size="lg" class="mt-8" />
 
-<div class="pt-4 text-xl text-muted-foreground">
+<div class="pt-8 text-xl text-muted-foreground">
+Quanto tempo o médico olhou para você,<br />
+e quanto tempo olhou para a tela?
+</div>
+
+<div class="mt-8 flex items-end justify-center gap-1.5">
+<div
+v-for="h in [14, 26, 40, 22, 52, 34, 62, 30, 48, 20, 56, 32, 44, 18, 50, 28, 38, 16]"
+:key="h"
+:style="{ height: h + 'px' }"
+class="w-1.5 rounded-full"
+:class="h > 40 ? 'bg-primary/50' : 'bg-primary/30'"
+></div>
+</div>
+
+<div class="pt-8 text-5xl font-semibold leading-tight">
+O médico decide.
+</div>
+<div class="text-5xl font-semibold leading-tight text-primary">
+A KTB Health registra.
+</div>
+
+<div class="pt-6 text-lg text-muted-foreground">
 Documento clínico pronto para revisão.
 </div>
 
-<div class="mt-6 border-l-4 border-primary pl-6">
-<div class="text-2xl font-semibold leading-snug">O médico decide.</div>
-<div class="text-2xl font-semibold leading-snug text-primary">A KTB Health registra.</div>
+<div class="absolute bottom-12 left-14 right-14 flex justify-center">
+<Badge variant="secondary" class="text-xs">Trilha: Saúde &amp; bem-estar</Badge>
 </div>
 
-<div class="pt-6 flex items-center gap-3">
-<Badge variant="secondary">Trilha: Saúde &amp; bem-estar</Badge>
-</div>
-
-<div class="mt-10 flex items-start justify-center gap-6">
-
-<div
-v-for="p in [
-{ name: 'Emanuel Corrêa Carneiro', initials: 'EC', photo: '/team/emanuel-correa-carneiro.jpg' },
-{ name: 'Luis Emidio', initials: 'LE', photo: '/team/luis-emidio.jpg' },
-{ name: 'Vinicius Emidio Bosi', initials: 'VB', photo: '/team/vinicius-emidio-bosi.jpg' },
-]"
-:key="p.name"
-class="flex w-48 flex-col items-center"
->
-<Avatar class="h-20 w-20 ring-2 ring-primary/20 ring-offset-4 ring-offset-background">
-<AvatarImage :src="p.photo" :alt="p.name" />
-<AvatarFallback class="bg-primary/10 text-xl font-semibold text-primary">{{ p.initials }}</AvatarFallback>
-</Avatar>
-<div class="mt-4 text-center text-sm font-medium leading-tight">{{ p.name }}</div>
-<div class="text-xs text-muted-foreground">KTB Health</div>
-</div>
-
+<div class="absolute bottom-4 left-14 right-14 text-center text-xs text-muted-foreground/70">
+Emanuel Corrêa Carneiro · Luis Emidio · Vinicius Emidio Bosi
 </div>
 
 <!--
-Tempo ~15s
+Tempo ~20s
 
 FALA:
-Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo olhou para a tela? Somos o Emanuel, o Luis e o Vinicius, da KTB Health, e a gente quer devolver esse tempo. O médico decide. A KTB Health registra.
+Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo olhou para a tela? Somos o Emanuel, o Luis e o Vinicius, da KTB Health, e a gente construiu algo para devolver esse tempo. O médico decide. A KTB Health registra.
 -->
 
 ---
@@ -62,21 +62,29 @@ Na sua última consulta, quanto tempo o médico olhou para você, e quanto tempo
 
 # O médico atende. Quem documenta?
 
-<div class="mt-8 max-w-3xl space-y-5 text-left">
-<div class="flex items-center gap-4">
-<div class="w-56 shrink-0 text-base">Com o paciente</div>
-<div class="h-9 flex-1 rounded-md bg-muted"><div class="h-9 rounded-md bg-primary/35" style="width: 27%"></div></div>
-<div class="w-14 text-right text-2xl font-bold">27%</div>
+<div class="mt-6 flex items-end justify-center gap-24">
+<div class="text-center">
+<div class="text-8xl font-bold leading-none text-muted-foreground/40">27%</div>
+<div class="mt-4 text-xl text-muted-foreground">com o paciente</div>
 </div>
-<div class="flex items-center gap-4">
-<div class="w-56 shrink-0 text-base font-semibold">Prontuário e burocracia</div>
-<div class="h-9 flex-1 rounded-md bg-muted"><div class="h-9 rounded-md bg-primary" style="width: 49%"></div></div>
-<div class="w-14 text-right text-2xl font-bold text-primary">49%</div>
+<div class="text-center">
+<div class="text-8xl font-bold leading-none text-primary">49%</div>
+<div class="mt-4 text-xl">prontuário e burocracia</div>
 </div>
-<div class="mt-2 border-l-4 border-primary pl-6">
+</div>
+
+<div class="mx-auto mt-10 h-16 w-full max-w-4xl overflow-hidden rounded-md bg-muted flex">
+<div class="h-16 bg-primary/35" style="width: 27%"></div>
+<div class="h-16 bg-primary" style="width: 49%"></div>
+</div>
+<div class="mx-auto mt-2 flex w-full max-w-4xl justify-between text-xs text-muted-foreground">
+<span>dia de trabalho medido</span>
+<span>estudo com 57 médicos</span>
+</div>
+
+<div class="mt-8 border-l-4 border-primary pl-6">
 <div class="text-2xl font-semibold leading-snug">Para cada hora com o paciente,</div>
-<div class="text-2xl font-semibold leading-snug text-primary">quase 2 horas de prontuário.</div>
-</div>
+<div class="text-2xl font-semibold leading-snug text-primary">quase o dobro de prontuário.</div>
 </div>
 
 <div class="absolute bottom-10 left-14 right-14 text-xs text-muted-foreground">
@@ -84,26 +92,28 @@ Fonte: Sinsky C. et al. Annals of Internal Medicine, 2016;165(11):753-760.
 </div>
 
 <!--
-Tempo ~20s
+Tempo ~25s
 
 FALA:
-Um estudo com 57 médicos: só 27% do dia vai para o paciente, quase metade para prontuário. Para cada hora de consulta, quase duas de papelada. O médico atende. Mas quem documenta?
+Isso não é impressão. Um estudo com 57 médicos, publicado na Annals of Internal Medicine: só 27% do dia vai para o paciente; quase metade, para prontuário e burocracia. Para cada hora de consulta, quase o dobro de papelada. O médico atende. Mas quem documenta?
 -->
 
 ---
 
-<div class="ktb-eyebrow">O produto</div>
+<div class="ktb-eyebrow">A solução</div>
 
 # O que é a KTB Health
 
-Uma plataforma de documentação clínica. Em produção, no ar.
+Escreve o rascunho do prontuário enquanto a consulta acontece.
+
+<Badge variant="secondary" class="mt-4 text-xs">Já em produção</Badge>
 
 <div class="mt-8 flex items-start justify-between">
 <template v-for="(st, i) in [
 { t: 'Escuta', d: 'a consulta, com consentimento', p: ['M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z', 'M19 10v2a7 7 0 0 1-14 0v-2', 'M12 19v3'] },
 { t: 'Transcreve', d: 'o áudio vira texto', p: ['M2 10v3', 'M6 6v11', 'M10 3v18', 'M14 8v7', 'M18 5v13', 'M22 10v3'] },
 { t: 'Estrutura', d: 'a anamnese, com evidências', p: ['M9 2h6a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1z', 'M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2', 'M12 11h4', 'M12 16h4', 'M8 11h.01', 'M8 16h.01'] },
-{ t: 'Médico revisa', d: 'edita e aprova', p: ['M13 21h8', 'M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5 83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z'] },
+{ t: 'Médico revisa', d: 'edita e aprova', p: ['M13 21h8', 'M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5 .83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z'] },
 ]" :key="st.t">
 <div class="flex w-44 flex-col items-center text-center">
 <div :class="['flex h-16 w-16 items-center justify-center rounded-full', i === 3 ? 'bg-primary text-white' : 'bg-primary/10 text-primary']">
@@ -116,44 +126,68 @@ Uma plataforma de documentação clínica. Em produção, no ar.
 </template>
 </div>
 
-<div class="mt-8 border-l-4 border-primary pl-6">
+<div class="mt-6 border-l-4 border-primary pl-6">
 <div class="text-2xl font-semibold leading-snug">Presencial, teleconsulta ou telefone.</div>
 <div class="text-2xl font-semibold leading-snug text-primary">Sem mudar o fluxo do médico.</div>
 </div>
 
+<div class="mt-4 text-sm text-muted-foreground">
+Exporta PDF, FHIR R4 e openEHR · Portais do paciente e da secretária
+</div>
+
 <!--
-Tempo ~15s
+Tempo ~24s
 
 FALA:
-A KTB Health documenta: escuta a consulta, transcreve, estrutura a anamnese com evidências e entrega o rascunho para o médico revisar. E não é mockup: está no ar, e a gente mostra ao vivo.
+A KTB Health não é mockup, já está no ar. O que ela é: um rascunho de prontuário escrito enquanto a consulta acontece. O fluxo é simples: ela escuta, transcreve, estrutura a anamnese com evidências e entrega para o médico revisar, editar e aprovar. Funciona presencial, em teleconsulta ou no telefone, sem mudar o fluxo do médico. E exporta PDF, FHIR R4 e openEHR, com portais para o paciente e a secretária. Agora, os números.
 -->
 
 ---
 
-<div class="ktb-eyebrow">A demo</div>
+<div class="ktb-eyebrow">Prova</div>
 
-# O que vocês vão ver ao vivo
+# O que a gente já mede
 
-<div class="mt-6 grid grid-cols-2 gap-x-10 gap-y-3 text-left">
-<div v-for="(item, i) in [
-'Consentimento explícito antes de gravar',
-'Consulta gravada ou áudio enviado',
-'Transcrição com Whisper',
-'Anamnese estruturada com evidências',
-'Médico edita e aprova a nota',
-'Exporta PDF, FHIR R4 e OpenEHR',
-'Paciente e secretária no mesmo fluxo',
-]" :key="item" class="flex items-start gap-3">
-<div class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-xs font-bold text-primary">{{ i + 1 }}</div>
-<div class="text-base leading-snug">{{ item }}</div>
+<div class="grid grid-cols-2 gap-8 pt-4 text-center">
+
+<div class="rounded-2xl border border-primary/20 bg-primary/5 p-6">
+<div class="text-7xl font-bold leading-none text-primary">13<span class="text-3xl">s</span></div>
+<div class="mt-3 text-base font-semibold">para transcrever uma consulta de 2min 40s</div>
+<div class="mt-1 text-xs text-muted-foreground">Workers AI Whisper, em produção</div>
 </div>
+
+<div class="rounded-2xl border border-primary/20 bg-primary/5 p-6">
+<div class="text-7xl font-bold leading-none text-primary">~10<span class="text-3xl">%</span></div>
+<div class="mt-3 text-base font-semibold">de erro (WER) em pt-BR clínico</div>
+<div class="mt-1 text-xs text-muted-foreground">eval suite: 24 consultas autorais, 8 especialidades</div>
+</div>
+
+</div>
+
+<div class="mt-6 rounded-2xl border border-primary/20 bg-primary/5 px-6 py-4 text-center">
+<div class="text-base font-semibold leading-snug">O médico não precisa confiar: cada uma das 8 seções da anamnese traz a fala original como evidência.</div>
+<div class="mt-2 text-xs text-muted-foreground">queixa principal · HDA · antecedentes · alergias · medicamentos · exame físico · hipóteses · conduta</div>
+</div>
+
+<div class="mt-4 text-sm text-muted-foreground">
+Sem digitar uma linha: o tempo volta para o paciente.
+</div>
+
+<div class="mt-6 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">Medimos o que o médico sente:</div>
+<div class="text-2xl font-semibold leading-snug text-primary">menos tela, mais paciente.</div>
+<div class="mt-1 text-sm text-muted-foreground">e o prontuário sai pronto para interoperar: PDF, FHIR R4 e openEHR.</div>
+</div>
+
+<div class="mt-6 flex justify-center">
+<Badge variant="secondary" class="text-sm">Demo ao vivo: no encerramento</Badge>
 </div>
 
 <!--
-Tempo ~15s
+Tempo ~26s
 
 FALA:
-Consentimento, gravação, transcrição, anamnese com evidência, revisão do médico, exportação e os portais do paciente e da secretária. Tudo isso, ao vivo.
+Medido em produção: observamos uma consulta de quase três minutos virar transcrição em 13 segundos. O erro, em torno de 10% em português clínico, vem de um eval local: um eval suite com 24 consultas autorais em 8 especialidades, com train e heldout, medindo WER, entidades e calibração por etapa. O médico não precisa confiar na IA: cada uma das 8 seções da anamnese vem com a fala original como evidência, e o prontuário sai em PDF, FHIR R4 e openEHR. Sem digitar uma linha: menos tela, mais paciente. Mas nada disso substitui a decisão do médico.
 -->
 
 ---
@@ -162,22 +196,36 @@ Consentimento, gravação, transcrição, anamnese com evidência, revisão do m
 
 # O que a KTB Health nunca faz
 
-Human-in-the-loop não é um recurso. É o produto inteiro.
+<div class="mt-8 text-4xl font-semibold leading-snug">
+A IA rascunha.<br />
+<span class="text-primary">O médico decide.</span>
+</div>
 
-- Nunca emite diagnóstico
-- Nunca decide conduta ou tratamento
-- Nunca sugere o que o médico deveria pensar
+<div class="mt-8 grid grid-cols-3 gap-4">
+<div
+v-for="n in [
+{ t: 'Nunca emite diagnóstico', d: 'sem laudo, sem hipótese clínica' },
+{ t: 'Nunca decide conduta ou tratamento', d: 'decisão é ato médico, sempre' },
+{ t: 'Nunca sugere o que o médico deveria pensar', d: 'sem vieses, sem segunda opinião automática' }
+]"
+:key="n.t"
+class="rounded-2xl border border-primary/20 bg-primary/5 p-5"
+>
+<div class="text-base font-semibold leading-snug">{{ n.t }}</div>
+<div class="mt-2 text-sm leading-snug text-muted-foreground">{{ n.d }}</div>
+</div>
+</div>
 
-<div class="mt-6 border-l-4 border-primary pl-6">
+<div class="mt-8 border-l-4 border-primary pl-6">
 <div class="text-2xl font-semibold leading-snug">O médico revisa, edita e aprova.</div>
 <div class="text-2xl font-semibold leading-snug text-primary">Nada entra no prontuário sem assinatura.</div>
 </div>
 
 <!--
-Tempo ~15s
+Tempo ~24s
 
 FALA:
-A KTB Health nunca diagnostica, nunca decide conduta, nunca diz ao médico o que pensar. Nada entra no prontuário sem a assinatura do médico.
+O que diferencia a KTB Health não é o que ela faz, é o que ela nunca faz. A IA rascunha, o médico decide. Nunca emite diagnóstico, nunca decide conduta ou tratamento, nunca sugere o que o médico deveria pensar. Human-in-the-loop não é um recurso: é o produto inteiro. O médico revisa, edita e aprova. Nada entra no prontuário sem a assinatura do médico. E a privacidade e a interoperabilidade não entram como feature: entram na arquitetura.
 -->
 
 ---
@@ -186,14 +234,19 @@ A KTB Health nunca diagnostica, nunca decide conduta, nunca diz ao médico o que
 
 # Feito para produção, não para demo
 
-<div class="grid grid-cols-2 gap-10 pt-5 text-left">
+<div class="mt-8 text-center">
+<div class="text-4xl font-semibold leading-tight">LGPD por arquitetura,</div>
+<div class="text-4xl font-semibold leading-tight text-primary">não por disclaimer.</div>
+</div>
+
+<div class="mt-10 grid grid-cols-2 gap-10 text-left">
 
 <div>
-<div class="text-base font-semibold text-primary">Técnica</div>
+<div class="text-base font-semibold text-primary">Stack</div>
 <div class="mt-2 space-y-2 text-sm leading-snug text-muted-foreground">
 <div>Cloudflare Workers + D1, filas, Whisper</div>
-<div>Exportadores FHIR R4 e OpenEHR</div>
-<div>RBAC, multi-tenant, auditoria, ZK por tenant</div>
+<div>Exportadores FHIR R4 e openEHR</div>
+<div>RBAC, multi-tenant, auditoria</div>
 </div>
 </div>
 
@@ -201,59 +254,41 @@ A KTB Health nunca diagnostica, nunca decide conduta, nunca diz ao médico o que
 <div class="text-base font-semibold text-primary">Privacidade</div>
 <div class="mt-2 space-y-2 text-sm leading-snug text-muted-foreground">
 <div>Consentimento explícito, acesso revogável</div>
+<div>Criptografia por tenant</div>
 <div>Dados sintéticos, self-host mediante acordo</div>
-<div>LGPD por arquitetura, não por disclaimer</div>
 </div>
 </div>
 
+</div>
+
+<div class="mt-8 border-l-4 border-primary pl-6">
+<div class="text-2xl font-semibold leading-snug">Privacidade e interoperabilidade:</div>
+<div class="text-2xl font-semibold leading-snug text-primary">restrições de arquitetura, não features.</div>
 </div>
 
 <!--
-Tempo ~20s
+Tempo ~27s
 
 FALA:
-Tecnicamente: monorepo TypeScript na Cloudflare, Whisper na transcrição, FHIR e OpenEHR prontos, RBAC e criptografia por tenant. E LGPD por arquitetura: consentimento explícito, dados sintéticos, self-host mediante acordo.
+E foi feito para produção, não para demo. O resumo é um só: LGPD por arquitetura, não por disclaimer. Na stack: monorepo TypeScript na Cloudflare, Whisper na transcrição, exportadores FHIR R4 e openEHR, RBAC, multi-tenant e auditoria. Na privacidade: consentimento explícito e revogável, criptografia por tenant, dados sintéticos e self-host mediante acordo. E é exatamente isso que vocês vão ver agora, ao vivo.
 -->
 
 ---
 
-<div class="ktb-eyebrow">Métricas</div>
+<div class="ktb-eyebrow">Obrigado · HackBrasil</div>
 
-# O que a gente já mede
+<KtbLogo size="lg" class="mt-8" />
 
-<div class="grid grid-cols-2 gap-10 pt-5 text-left">
+<div class="mt-8 text-5xl font-semibold leading-tight">O médico olha para o paciente.</div>
+<div class="text-5xl font-semibold leading-tight text-primary">A KTB Health registra.</div>
 
-<div>
-<div class="text-base font-semibold text-primary">Tempo até a nota</div>
-<div class="mt-2 text-sm leading-snug text-muted-foreground">Consulta de 2min40s → transcrição em <b>13s</b> (Workers AI Whisper, produção)</div>
+<div class="mt-8 text-lg text-muted-foreground">
+Lembra da pergunta do começo? O tempo de volta é a resposta.
 </div>
 
-<div>
-<div class="text-base font-semibold text-primary">Qualidade da transcrição</div>
-<div class="mt-2 text-sm leading-snug text-muted-foreground">WER <b>~10%</b> em pt-BR clínico (24 consultas autorais no eval suite)</div>
-</div>
-
-</div>
-
-<div class="mt-6 border-l-4 border-primary pl-6">
-<div class="text-2xl font-semibold leading-snug">Medimos o que o médico sente:</div>
-<div class="text-2xl font-semibold leading-snug text-primary">menos tela, mais paciente.</div>
-</div>
-
-<!--
-Tempo ~15s
-
-FALA:
-Medido em produção: uma consulta de quase três minutos vira transcrição em 13 segundos, com WER em torno de 10% em português clínico, avaliado num cohort de 24 consultas autorais. O resto da nota é revisão do médico.
--->
-
----
-
-# Obrigado
-
-<div class="mt-10 border-l-4 border-primary pl-6">
-<div class="text-4xl font-semibold leading-snug">O médico olha para o paciente.</div>
-<div class="text-4xl font-semibold leading-snug text-primary">A KTB Health registra.</div>
+<div class="mt-6 text-base font-medium">
+github.com/ktbhealth/product
+<span class="font-normal text-muted-foreground">· código aberto, clone e rode local</span>
 </div>
 
 <div class="absolute bottom-10 left-14 right-14 text-xs text-muted-foreground">
@@ -261,8 +296,8 @@ Medido em produção: uma consulta de quase três minutos vira transcrição em 
 </div>
 
 <!--
-Tempo ~10s
+Tempo ~18s
 
 FALA:
-Lembra da pergunta do começo? Com a KTB Health, o médico olha para o paciente. O resto, a gente registra. Obrigado!
+Lembra da pergunta do começo? Com a KTB Health, o médico olha para o paciente. O resto, a gente registra. Obrigado. E agora, ao vivo: uma consulta de verdade.
 -->
