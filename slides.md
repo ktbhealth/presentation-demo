@@ -15,7 +15,7 @@ timer: countdown
 
 <KtbLogo size="lg" class="mt-8" />
 
-<div class="pt-8 text-xl text-muted-foreground">
+<div class="pt-6 text-xl text-muted-foreground">
 Quanto tempo o médico olhou para você,<br />
 e quanto tempo olhou para a tela?
 </div>
@@ -37,7 +37,7 @@ O médico decide.
 A KTB Health registra.
 </div>
 
-<div class="pt-6 text-lg text-muted-foreground">
+<div class="pt-4 text-lg text-muted-foreground">
 Documento clínico pronto para revisão.
 </div>
 
@@ -148,15 +148,15 @@ A KTB Health não é mockup, já está no ar. O que ela é: um rascunho de pront
 
 # O que a gente já mede
 
-<div class="grid grid-cols-2 gap-8 pt-4 text-center">
+<div class="grid grid-cols-2 gap-6 pt-4 text-center">
 
-<div class="rounded-2xl border border-primary/20 bg-primary/5 p-6">
+<div class="rounded-2xl border border-primary/20 bg-primary/5 p-5">
 <div class="text-7xl font-bold leading-none text-primary">13<span class="text-3xl">s</span></div>
 <div class="mt-3 text-base font-semibold">para transcrever uma consulta de 2min 40s</div>
 <div class="mt-1 text-xs text-muted-foreground">Workers AI Whisper, em produção</div>
 </div>
 
-<div class="rounded-2xl border border-primary/20 bg-primary/5 p-6">
+<div class="rounded-2xl border border-primary/20 bg-primary/5 p-5">
 <div class="text-7xl font-bold leading-none text-primary">~10<span class="text-3xl">%</span></div>
 <div class="mt-3 text-base font-semibold">de erro (WER) em pt-BR clínico</div>
 <div class="mt-1 text-xs text-muted-foreground">eval suite: 24 consultas autorais, 8 especialidades</div>
@@ -164,23 +164,19 @@ A KTB Health não é mockup, já está no ar. O que ela é: um rascunho de pront
 
 </div>
 
-<div class="mt-6 rounded-2xl border border-primary/20 bg-primary/5 px-6 py-4 text-center">
+<div class="mt-5 rounded-2xl border border-primary/20 bg-primary/5 px-6 py-3 text-center">
 <div class="text-base font-semibold leading-snug">O médico não precisa confiar: cada uma das 8 seções da anamnese traz a fala original como evidência.</div>
-<div class="mt-2 text-xs text-muted-foreground">queixa principal · HDA · antecedentes · alergias · medicamentos · exame físico · hipóteses · conduta</div>
+<div class="mt-1.5 text-xs text-muted-foreground">queixa principal · HDA · antecedentes · alergias · medicamentos · exame físico · hipóteses · conduta</div>
 </div>
 
-<div class="mt-4 text-sm text-muted-foreground">
-Sem digitar uma linha: o tempo volta para o paciente.
-</div>
-
-<div class="mt-6 border-l-4 border-primary pl-6">
+<div class="mt-4 border-l-4 border-primary pl-6">
 <div class="text-2xl font-semibold leading-snug">Medimos o que o médico sente:</div>
 <div class="text-2xl font-semibold leading-snug text-primary">menos tela, mais paciente.</div>
 <div class="mt-1 text-sm text-muted-foreground">e o prontuário sai pronto para interoperar: PDF, FHIR R4 e openEHR.</div>
 </div>
 
-<div class="mt-6 flex justify-center">
-<Badge variant="secondary" class="text-sm">Demo ao vivo: no encerramento</Badge>
+<div class="mt-4 flex justify-center">
+<Badge variant="secondary" class="text-xs">Demo ao vivo: no encerramento</Badge>
 </div>
 
 <!--
